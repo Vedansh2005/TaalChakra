@@ -51,7 +51,8 @@ export function getCalendarUrl() {
   const title = encodeURIComponent(sammelan.title)
   const details = encodeURIComponent(sammelan.purpose.join(' '))
   const location = encodeURIComponent(sammelan.venue)
-  const start = '20270103T043000Z' // 10:00 AM IST = 04:30 UTC
-  const end = '20270103T153000Z' // 9:00 PM IST = 15:30 UTC
+  const day = sammelan.dateISO.replace(/-/g, '')
+  const start = `${day}T043000Z` // 10:00 AM IST = 04:30 UTC
+  const end = `${day}T153000Z` // 9:00 PM IST = 15:30 UTC
   return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${start}/${end}&details=${details}&location=${location}`
 }

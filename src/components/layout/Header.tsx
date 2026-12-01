@@ -73,52 +73,10 @@ export default function Header() {
     return () => window.removeEventListener('keydown', handleKeyDown)
   }, [menuOpen, closeMenu])
 
-  // Universal navigation handler for mobile links
+  // Layout scrolls to the top or to the #section on every navigation
   const handleMobileNav = (to: string) => {
-    // 1. Immediately close the drawer
     closeMenu()
-
-    // 2. Perform smooth scroll or navigation
-    if (to.includes('#')) {
-      const [path, hash] = to.split('#')
-      const targetPath = path || '/'
-      const isCurrentPage = location.pathname === targetPath || (targetPath === '/' && location.pathname === '')
-
-      if (isCurrentPage && hash) {
-        const element = document.getElementById(hash)
-        if (element) {
-          element.scrollIntoView({ behavior: 'smooth' })
-          window.history.pushState(null, '', `#${hash}`)
-          return
-        }
-      }
-      navigate(to)
-    } else {
-      if (location.pathname === to) {
-        window.scrollTo({ top: 0, behavior: 'smooth' })
-      } else {
-        navigate(to)
-        window.scrollTo({ top: 0, behavior: 'instant' })
-      }
-    }
-  }
-
-  // Desktop click handler for hash links
-  const handleDesktopNavClick = (to: string, e: React.MouseEvent) => {
-    if (to.includes('#')) {
-      const [path, hash] = to.split('#')
-      const isCurrentPage =
-        !path || path === '' || path === location.pathname || (path === '/' && location.pathname === '/')
-
-      if (isCurrentPage && hash) {
-        e.preventDefault()
-        const element = document.getElementById(hash)
-        if (element) {
-          element.scrollIntoView({ behavior: 'smooth' })
-          window.history.pushState(null, '', `#${hash}`)
-        }
-      }
-    }
+    navigate(to)
   }
 
   return (
@@ -134,7 +92,6 @@ export default function Header() {
           {/* Brand Link with clean Logo */}
           <Link
             to="/"
-            onClick={(e) => handleDesktopNavClick('/', e)}
             className="flex items-center gap-2.5 sm:gap-3 group select-none flex-shrink-0"
             aria-label="Taal Chakra Home"
           >
@@ -146,14 +103,9 @@ export default function Header() {
                 }`}
               >
                 <img
-                  src="/images/logo/logo-transparent.png"
+                  src="/images/logo/logo.png"
                   alt="Taal Chakra Logo"
                   className="w-full h-full object-contain filter drop-shadow-[0_0_3px_rgba(235,187,146,0.35)]"
-                  onError={(e) => {
-                    const el = e.target as HTMLImageElement
-                    el.onerror = null
-                    el.src = '/images/logo/logo.png'
-                  }}
                 />
               </div>
             </div>
@@ -187,7 +139,6 @@ export default function Header() {
                 <Link
                   key={link.to}
                   to={link.to}
-                  onClick={(e) => handleDesktopNavClick(link.to, e)}
                   className={`link-underline px-2.5 py-1.5 text-xs font-medium tracking-wider uppercase transition-colors whitespace-nowrap ${
                     isActive
                       ? 'text-peach font-bold'
@@ -212,7 +163,6 @@ export default function Header() {
           <div className="hidden lg:flex xl:hidden items-center gap-3">
             <Link
               to="/#baithaks"
-              onClick={(e) => handleDesktopNavClick('/#baithaks', e)}
               className="text-xs text-cream/85 hover:text-peach transition-colors font-medium"
             >
               Baithaks
@@ -220,7 +170,6 @@ export default function Header() {
             <span className="text-cream/30">•</span>
             <Link
               to="/#sammelans"
-              onClick={(e) => handleDesktopNavClick('/#sammelans', e)}
               className="text-xs text-cream/85 hover:text-peach transition-colors font-medium"
             >
               Sammelans
@@ -273,14 +222,9 @@ export default function Header() {
                 onClick={() => handleMobileNav('/')}
               >
                 <img
-                  src="/images/logo/logo-transparent.png"
+                  src="/images/logo/logo.png"
                   alt="Taal Chakra Logo"
                   className="w-10 h-10 rounded-full border border-peach/40 p-1 bg-navy/60 object-contain"
-                  onError={(e) => {
-                    const el = e.target as HTMLImageElement
-                    el.onerror = null
-                    el.src = '/images/logo/logo.png'
-                  }}
                 />
                 <div>
                   <div className="font-devanagari text-peach text-base font-bold leading-tight">
@@ -296,10 +240,6 @@ export default function Header() {
               <button
                 type="button"
                 onClick={closeMenu}
-                onTouchEnd={(e) => {
-                  e.preventDefault()
-                  closeMenu()
-                }}
                 className="flex items-center gap-2 px-3.5 py-2 rounded-full bg-peach/20 border border-peach/70 text-peach hover:bg-peach hover:text-navy active:bg-peach active:text-navy transition-colors text-xs font-body font-bold uppercase tracking-wider cursor-pointer shadow-md select-none touch-manipulation"
                 aria-label="Close navigation menu"
               >
@@ -323,10 +263,6 @@ export default function Header() {
                       key={link.to}
                       type="button"
                       onClick={() => handleMobileNav(link.to)}
-                      onTouchEnd={(e) => {
-                        e.preventDefault()
-                        handleMobileNav(link.to)
-                      }}
                       className={`w-full flex items-center justify-between py-3.5 px-3.5 rounded-sm text-left transition-colors cursor-pointer select-none touch-manipulation ${
                         isActive
                           ? 'bg-peach/20 text-peach font-bold border-l-4 border-peach'
@@ -355,10 +291,6 @@ export default function Header() {
                 <button
                   type="button"
                   onClick={() => handleMobileNav('/sammelan#sponsors')}
-                  onTouchEnd={(e) => {
-                    e.preventDefault()
-                    handleMobileNav('/sammelan#sponsors')
-                  }}
                   className="w-full py-3 px-4 rounded-sm bg-peach text-navy hover:bg-peach/90 active:bg-peach/80 text-sm font-semibold tracking-wide uppercase transition-colors shadow-md text-center cursor-pointer select-none touch-manipulation block"
                 >
                   Support Taal Chakra · प्रायोजक व्हा

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { useReducedMotion } from '@/hooks'
+import { useReducedMotion } from 'framer-motion'
 import { site } from '@/content/site'
 import {
   TablaIcon,
@@ -171,12 +171,9 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
               transition={{ duration: 0.8, ease: 'easeOut' }}
             >
               <img
-                src="/images/logo/logo-transparent.png"
+                src="/images/logo/logo.png"
                 alt="ताल चक्र बोधचिन्ह"
                 className="w-full h-full object-contain"
-                onError={(e) => {
-                  ;(e.target as HTMLImageElement).src = '/images/logo/logo.png'
-                }}
               />
             </motion.div>
           </div>

@@ -67,13 +67,12 @@ public/images/
 ├── guru-vandana/    <- Annual Guru Vandana celebration photos
 ├── students/        <- Individual student portraits
 ├── artists/         <- 21 Sammelan artists photos
-├── performances/    <- Stage performance photos
-└── gallery/         <- Automatic photo gallery
+└── performances/    <- Stage performance photos
 ```
 
 ### Adding Photos to the Gallery (Automatic!)
 The photo gallery uses automatic detection. To add a new photo to the gallery:
-1. Drop your `.jpg`, `.jpeg`, `.png`, or `.webp` photo directly into `public/images/gallery/`.
+1. Drop your `.jpg`, `.jpeg`, `.png`, or `.webp` photo directly into `src/assets/gallery/`.
 2. Name the file with its category prefix:
    - `workshop-02.jpg` (categorized under **Workshops**)
    - `baithak-02.jpg` (categorized under **Baithaks**)
@@ -88,10 +87,10 @@ The photo gallery uses automatic detection. To add a new photo to the gallery:
 
 ## ✉️ Contact Form Configuration
 
-The contact form is configured to work with either **Formspree** or **Web3Forms**, with a built-in fallback to direct email (`mailto:`).
+The contact form works with **Formspree**, with a built-in fallback to direct email (`mailto:`).
 
 To receive messages directly to your inbox:
-1. Create a free form at [Formspree.io](https://formspree.io) or [Web3Forms.com](https://web3forms.com).
+1. Create a free form at [Formspree.io](https://formspree.io).
 2. Copy `.env.example` to `.env`:
    ```bash
    cp .env.example .env

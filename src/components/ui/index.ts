@@ -7,6 +7,5 @@ export {
   TanpuraIcon,
   HarmoniumIcon,
   GhungrooIcon,
-  ClassicalEmblem,
 } from './InstrumentIcons'
 

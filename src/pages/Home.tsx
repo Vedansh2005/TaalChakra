@@ -17,12 +17,18 @@ import { baithakDetails, sammelansOrganized } from '@/content/programs'
 import { getCalendarUrl } from '@/utils/seo'
 
 // ── Gallery images for the photo strip ───────────────────────
+import gv1 from '@/assets/gallery/guru-vandana-01.jpg'
+import baithak1 from '@/assets/gallery/baithak-01.jpg'
+import event1 from '@/assets/gallery/event-01.jpg'
+import gv2 from '@/assets/gallery/guru-vandana-02.jpg'
+import perf1 from '@/assets/gallery/performance-01.jpg'
+
 const galleryImages = [
-  { src: '/images/gallery/guru-vandana-01.jpg', alt: 'Guru Vandana celebration' },
-  { src: '/images/gallery/baithak-01.jpg', alt: 'Monthly baithak performance' },
-  { src: '/images/gallery/event-01.jpg', alt: 'Taal Chakra event' },
-  { src: '/images/gallery/guru-vandana-02.jpg', alt: 'Guru Vandana group performance' },
-  { src: '/images/gallery/performance-01.jpg', alt: 'Student performance' },
+  { src: gv1, alt: 'Guru Vandana celebration' },
+  { src: baithak1, alt: 'Monthly baithak performance' },
+  { src: event1, alt: 'Taal Chakra event' },
+  { src: gv2, alt: 'Guru Vandana group performance' },
+  { src: perf1, alt: 'Student performance' },
 ]
 
 // ── Stat counter sub-component ───────────────────────────────

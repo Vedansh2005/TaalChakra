@@ -225,15 +225,17 @@ export default function Sammelan() {
 
             {/* Action buttons */}
             <div className="pt-6 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
-              <Button
-                href={sammelan.sponsorship.proposalPdf}
-                download="Taal_Chakra_Sammelan_Proposal.pdf"
-                variant="primary"
-                size="md"
-                className="w-full sm:w-auto flex items-center justify-center gap-2"
-              >
-                <Download size={16} /> Download Proposal (PDF)
-              </Button>
+              {sammelan.sponsorship.proposalPdf && (
+                <Button
+                  href={sammelan.sponsorship.proposalPdf}
+                  download="Taal_Chakra_Sammelan_Proposal.pdf"
+                  variant="primary"
+                  size="md"
+                  className="w-full sm:w-auto flex items-center justify-center gap-2"
+                >
+                  <Download size={16} /> Download Proposal (PDF)
+                </Button>
+              )}
               <Button to="/contact" variant="outline" size="md" className="w-full sm:w-auto text-center">
                 Contact for Sponsorship
               </Button>

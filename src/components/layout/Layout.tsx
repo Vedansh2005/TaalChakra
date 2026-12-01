@@ -15,28 +15,30 @@ function PageLoader() {
 }
 
 export default function Layout() {
-  const { pathname, hash } = useLocation()
+  const { hash, key } = useLocation()
 
-  // Scroll to top or scroll to hash target on navigation
+  // Scroll to top or to the hash target on every navigation; keyed on `key` so re-clicking the current link scrolls too
   useEffect(() => {
     if (hash) {
       const elementId = hash.replace('#', '')
       let attempts = 0
+      let timer: ReturnType<typeof setTimeout>
       const tryScroll = () => {
         const target = document.getElementById(elementId)
         if (target) {
           target.scrollIntoView({ behavior: 'smooth' })
         } else if (attempts < 6) {
           attempts++
-          setTimeout(tryScroll, 100)
+          timer = setTimeout(tryScroll, 100)
         }
       }
-      const timer = setTimeout(tryScroll, 100)
+      timer = setTimeout(tryScroll, 100)
       return () => clearTimeout(timer)
     } else {
-      window.scrollTo(0, 0)
+      // instant: the CSS smooth scroll gets cancelled by the re-render on same-page clicks
+      window.scrollTo({ top: 0, behavior: 'instant' })
     }
-  }, [pathname, hash])
+  }, [key, hash])
 
   return (
     <div className="min-h-screen flex flex-col">

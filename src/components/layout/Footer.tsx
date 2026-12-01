@@ -42,7 +42,7 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <Link to="/" className="flex items-center gap-3.5 mb-4">
               <img
-                src="/images/logo/logo-transparent.png"
+                src="/images/logo/logo.png"
                 alt="Taal Chakra logo"
                 className="w-14 h-14 rounded-full border border-peach/30 object-cover shadow-sm"
                 onError={(e) => {

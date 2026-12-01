@@ -100,10 +100,12 @@ export default function Contact() {
                 <div className="p-6 bg-green-50 border border-green-200 rounded-sm text-center space-y-3">
                   <CheckCircle size={36} className="text-green-600 mx-auto" />
                   <h3 className="font-heading font-semibold text-xl text-green-900">
-                    Message Sent Successfully
+                    {endpoint ? 'Message Sent Successfully' : 'Opening Your Email App'}
                   </h3>
                   <p className="text-sm text-green-800 font-body">
-                    Thank you for reaching out. We will connect with you soon.
+                    {endpoint
+                      ? 'Thank you for reaching out. We will connect with you soon.'
+                      : 'Your message is ready in your email app. Please press Send there to deliver it.'}
                   </p>
                   <Button
                     onClick={() => setStatus('idle')}

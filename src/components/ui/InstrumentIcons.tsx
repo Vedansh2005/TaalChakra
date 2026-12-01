@@ -146,25 +146,3 @@ export function GhungrooIcon({ className = 'text-peach', size = 28 }: IconProps)
     </svg>
   )
 }
-
-// 🎼 Saptaswara & Naad Emblem (नाद, सूर, लय)
-export function ClassicalEmblem({ className = 'text-peach', size = 32 }: IconProps) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 64 64"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.5"
-      className={className}
-      aria-label="Classical Emblem"
-    >
-      <circle cx="32" cy="32" r="28" strokeOpacity="0.3" strokeDasharray="3 3" />
-      <circle cx="32" cy="32" r="22" strokeOpacity="0.6" />
-      <circle cx="32" cy="32" r="16" strokeOpacity="0.9" />
-      <path d="M32 10v44M10 32h44" strokeOpacity="0.25" />
-      <circle cx="32" cy="32" r="4" fill="currentColor" />
-    </svg>
-  )
-}

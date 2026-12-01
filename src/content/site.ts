@@ -24,8 +24,6 @@ export const site = {
       'Show the diversity of Indian classical music — vocal, tabla, harmonium, songs, and dance',
       'Give young musicians a stage to perform and grow',
     ],
-    // Edit this when you know the founding year
-    foundingYear: '2020',
     timeline: [
       { year: '2020', label: 'Founded in Siolim, Goa' },
       { year: '2025', label: 'Registered under the Dept. of Art and Culture, Government of Goa' },

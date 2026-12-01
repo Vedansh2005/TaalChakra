@@ -11,7 +11,11 @@ export default function Students() {
     if (!selectedStudent) return
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setSelectedStudent(null)
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    document.body.style.overflow = 'hidden'
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      document.body.style.overflow = ''
+    }
   }, [selectedStudent])
 
   return (
@@ -118,6 +122,7 @@ export default function Students() {
             >
               <button
                 onClick={() => setSelectedStudent(null)}
+                autoFocus
                 className="absolute top-4 right-4 text-navy/60 hover:text-navy p-1 transition-colors"
                 aria-label="Close dialog"
               >

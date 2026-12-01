@@ -27,7 +27,8 @@ export const sammelan = {
   sponsorship: {
     intro:
       'The Sangeet Sammelan is made possible by the support of sponsors. If you or your organisation would like to be part of this event, we would be glad to hear from you.',
-    proposalPdf: '/docs/proposal.pdf',
+    // Put the real PDF in public/docs/ and set e.g. '/docs/proposal.pdf'; the download button stays hidden while this is empty
+    proposalPdf: '',
     categories: [
       {
         title: 'Title Sponsor',

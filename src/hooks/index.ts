@@ -1,27 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 
-// ── Scroll direction ─────────────────────────────────────────
-export function useScrollDirection() {
-  const [scrollDir, setScrollDir] = useState<'up' | 'down'>('up')
-  const [scrollY, setScrollY] = useState(0)
-
-  useEffect(() => {
-    let lastY = window.scrollY
-    const handler = () => {
-      const y = window.scrollY
-      setScrollY(y)
-      if (Math.abs(y - lastY) > 5) {
-        setScrollDir(y > lastY ? 'down' : 'up')
-        lastY = y
-      }
-    }
-    window.addEventListener('scroll', handler, { passive: true })
-    return () => window.removeEventListener('scroll', handler)
-  }, [])
-
-  return { scrollDir, scrollY }
-}
-
 // ── Intersection observer for reveal animations ──────────────
 export function useInView(options?: IntersectionObserverInit) {
   const ref = useRef<HTMLDivElement>(null)
@@ -65,21 +43,6 @@ export function useCounter(end: number, duration = 2000, start = false) {
   return count
 }
 
-// ── Reduced motion preference ────────────────────────────────
-export function useReducedMotion() {
-  const [reduced, setReduced] = useState(false)
-
-  useEffect(() => {
-    const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
-    setReduced(mq.matches)
-    const handler = (e: MediaQueryListEvent) => setReduced(e.matches)
-    mq.addEventListener('change', handler)
-    return () => mq.removeEventListener('change', handler)
-  }, [])
-
-  return reduced
-}
-
 // ── Session-based intro flag ─────────────────────────────────
 export function useIntroSeen() {
   const [seen, setSeen] = useState(() => {
@@ -117,14 +80,14 @@ export function useGalleryImages(): GalleryImage[] {
   const [images, setImages] = useState<GalleryImage[]>([])
 
   useEffect(() => {
-    const modules = import.meta.glob<string>('../../public/images/gallery/*.{jpg,jpeg,png,webp}', {
+    const modules = import.meta.glob<string>('../assets/gallery/*.{jpg,jpeg,png,webp}', {
       eager: true,
       import: 'default',
     })
 
     const imgs: GalleryImage[] = Object.keys(modules).map((path) => {
       const filename = path.split('/').pop() || ''
-      const src = modules[path] || path.replace(/^.*\/public/, '')
+      const src = modules[path]
       // Derive category from filename prefix (e.g., "guru-vandana-01.jpg" → "guru-vandana")
       const match = filename.match(/^([a-z-]+?)(?:-\d+)?\.\w+$/i)
       const category = match ? match[1].toLowerCase() : 'event'

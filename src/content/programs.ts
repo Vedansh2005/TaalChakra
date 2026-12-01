@@ -1,17 +1,5 @@
 // Programs, Baithaks, and Sammelans organized by Taal Chakra Sangeet Saunstha
 
-export interface Program {
-  id: string
-  title: string
-  titleMarathi?: string
-  subtitle?: string
-  description: string[]
-  image: string
-  stats?: { value: string; label: string; labelMarathi?: string }[]
-  featured?: boolean
-}
-
-// ── 1. Dedicated Baithaks Content ──────────────────────────────
 export const baithakDetails = {
   title: 'Monthly Baithaks',
   titleMarathi: 'मासिक संगीत बैठक परंपरा',
@@ -132,59 +120,5 @@ export const sammelansOrganized: SammelanEvent[] = [
       'Best Tabla Accompanist trophies in drama festivals',
       'Solo stage concerts in Pune, Mumbai, and Goa',
     ],
-  },
-]
-
-// ── 3. General Programs list for existing references ───────────
-export const programs: Program[] = [
-  {
-    id: 'baithaks',
-    title: 'Monthly Baithaks',
-    titleMarathi: 'मासिक संगीत बैठका',
-    subtitle: 'Music in every home',
-    description: [
-      'Each month, we hold a baithak at a different student\'s home. Four to five artists come together to perform tabla, vocal, and harmonium in an authentic acoustic setting.',
-      'We have held over 35 baithaks so far, and they continue as our most cherished monthly riyaz.',
-    ],
-    image: '/images/baithaks/baithak-performance.jpg',
-    stats: [
-      { value: '35+', label: 'Baithaks held', labelMarathi: 'बैठका संपन्न' },
-      { value: '4–5', label: 'Artists each session', labelMarathi: 'कलाकार' },
-    ],
-  },
-  {
-    id: 'sammelans',
-    title: 'Sammelans & Mahotsavs',
-    titleMarathi: 'संगीत संमेलने व महोत्सव',
-    subtitle: 'Large-scale festivals and cultural celebrations',
-    description: [
-      'From the grand Taal Chakra Sangeet Sammelan 2027 at Kala Academy to annual Guru Vandana festivals running 5+ years with 20+ performances each time.',
-    ],
-    image: '/images/hero/inauguration.jpg',
-    featured: true,
-    stats: [
-      { value: '21', label: 'Artists at Sammelan', labelMarathi: 'कलाकार' },
-      { value: '5+', label: 'Years of Guru Vandana', labelMarathi: 'वर्षे' },
-    ],
-  },
-  {
-    id: 'workshops',
-    title: 'Workshops & Guidance',
-    titleMarathi: 'कार्यशाळा व मार्गदर्शन',
-    subtitle: 'Nurturing classical rhythm & technique',
-    description: [
-      'Taal Chakra organizes focused riyaz sessions and classical workshops where disciples deepen their grasp of peshkar, kaidas, relas, and layakaari under experienced guidance.',
-    ],
-    image: '/images/hero/inauguration.jpg',
-  },
-  {
-    id: 'performances',
-    title: 'Concerts & Competitions',
-    titleMarathi: 'मंच सादरीकरण व यश',
-    subtitle: 'On stage, across Goa and Maharashtra',
-    description: [
-      'Our students regularly perform at cultural events and drama competitions across Goa and Maharashtra, winning Best Accompanist and merit trophies.',
-    ],
-    image: '/images/performances/stage-performance.jpg',
   },
 ]
