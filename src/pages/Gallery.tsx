@@ -83,7 +83,7 @@ function Gallery() {
   }
 
   return (
-    <main>
+    <div>
       {/* ═══════════ PAGE HEADER ═══════════ */}
       <section className="bg-navy-dark py-24 md:py-32 pt-28 sm:pt-32">
         <div className="container-narrow text-center">
@@ -277,7 +277,7 @@ function Gallery() {
           </motion.div>
         )}
       </AnimatePresence>
-    </main>
+    </div>
   )
 }
 

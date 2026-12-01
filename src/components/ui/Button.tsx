@@ -67,7 +67,8 @@ export default function Button({
           window.history.pushState(null, '', `#${hash}`)
         }
       } else if (path && hash) {
-        // Navigate to new page and let Layout scroll to hash
+        // Navigate to new page and let Layout scroll to hash; stop the default <a>/<Link> nav from firing too
+        e.preventDefault()
         navigate(`${path}#${hash}`)
       }
     }

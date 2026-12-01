@@ -1,7 +1,7 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { Calendar, MapPin, Music, Sparkles, CheckCircle2, ArrowRight } from 'lucide-react'
+import { Calendar, MapPin, Music, Sparkles, ArrowRight } from 'lucide-react'
 import { Reveal, Button, SectionHeading, SafeImage } from '@/components/ui'
 import {
   TablaIcon,
@@ -94,7 +94,7 @@ export default function Home() {
   const statsView = useInView({ threshold: 0.3 })
 
   return (
-    <main>
+    <div>
       {/* ─────────────────────────────────────────────────────────
           1. HERO SECTION
       ───────────────────────────────────────────────────────── */}
@@ -721,6 +721,6 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
-    </main>
+    </div>
   )
 }

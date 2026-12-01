@@ -6,8 +6,7 @@ import {
   GhungrooIcon,
 } from '@/components/ui/InstrumentIcons'
 import { baithakDetails, sammelansOrganized } from '@/content/programs'
-import { Link } from 'react-router-dom'
-import { MapPin, Calendar, CheckCircle2 } from 'lucide-react'
+import { MapPin, CheckCircle2 } from 'lucide-react'
 
 export default function Programs() {
   return (

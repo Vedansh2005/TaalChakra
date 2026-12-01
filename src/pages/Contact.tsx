@@ -9,7 +9,7 @@ import {
   CheckCircle,
   AlertCircle,
 } from 'lucide-react'
-import { Reveal, SectionHeading, Button } from '@/components/ui'
+import { Button } from '@/components/ui'
 import { site } from '@/content/site'
 import { social } from '@/content/social'
 

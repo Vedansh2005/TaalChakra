@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, Award } from 'lucide-react'
 import { Reveal, SectionHeading, SafeImage } from '@/components/ui'
@@ -6,6 +6,13 @@ import { students, Student } from '@/content/students'
 
 export default function Students() {
   const [selectedStudent, setSelectedStudent] = useState<Student | null>(null)
+
+  useEffect(() => {
+    if (!selectedStudent) return
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setSelectedStudent(null)
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [selectedStudent])
 
   return (
     <div className="bg-cream">

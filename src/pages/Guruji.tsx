@@ -1,4 +1,4 @@
-import { Reveal, SectionHeading, SafeImage } from '@/components/ui'
+import { Reveal, SafeImage } from '@/components/ui'
 import { guruji } from '@/content/guruji'
 
 export default function Guruji() {
