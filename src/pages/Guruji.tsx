@@ -94,13 +94,91 @@ export default function Guruji() {
         </div>
       </section>
 
+      {/* Biodata */}
+      <section className="section-padding bg-blue-grey/40 border-t border-navy/5">
+        <div className="container-narrow">
+          <Reveal>
+            <span className="text-xs uppercase tracking-widest text-gold font-semibold">Biodata</span>
+            <h2 className="text-h2 font-heading font-semibold text-navy mt-1">
+              परिचय · Journey in Tabla
+            </h2>
+            <div className="heading-line my-6" />
+          </Reveal>
+
+          <Reveal delay={0.05}>
+            <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {guruji.facts.map((f) => (
+                <div key={f.label} className="p-4 bg-white border border-navy/10 rounded-sm">
+                  <dt className="text-xs uppercase tracking-wider text-gold font-semibold">{f.label}</dt>
+                  <dd className="mt-1 text-navy font-medium font-body">{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </Reveal>
+
+          <Reveal delay={0.1}>
+            <p className="mt-10 text-ink/85 text-lg leading-relaxed font-body max-w-3xl">
+              {guruji.earlyYears}
+            </p>
+          </Reveal>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 mt-12">
+            <Reveal delay={0.1}>
+              <h3 className="text-xl font-heading font-semibold text-navy mb-5">
+                Gurus · <span className="font-devanagari">गुरु परंपरा</span>
+              </h3>
+              <ol className="space-y-5 border-l-2 border-gold/40 pl-5">
+                {guruji.gurus.map((g) => (
+                  <li key={g.name}>
+                    <p className="font-semibold text-navy font-body">{g.name}</p>
+                    <p className="font-devanagari text-gold text-sm">{g.nameMarathi}</p>
+                    <p className="text-ink/75 text-sm font-body mt-1">{g.detail}</p>
+                  </li>
+                ))}
+              </ol>
+            </Reveal>
+
+            <Reveal delay={0.15}>
+              <h3 className="text-xl font-heading font-semibold text-navy mb-5">
+                Teaching · <span className="font-devanagari">अध्यापन</span>
+              </h3>
+              <ol className="space-y-5 border-l-2 border-gold/40 pl-5">
+                {guruji.teaching.map((t) => (
+                  <li key={t.period}>
+                    <p className="font-semibold text-navy font-body">{t.period}</p>
+                    <p className="text-ink/75 text-sm font-body mt-1">{t.place}</p>
+                  </li>
+                ))}
+              </ol>
+
+              <h3 className="text-xl font-heading font-semibold text-navy mt-10 mb-5">
+                Highlights · <span className="font-devanagari">कामगिरी</span>
+              </h3>
+              <ul className="space-y-3">
+                {guruji.highlights.map((h) => (
+                  <li key={h} className="flex gap-3 text-ink/80 font-body">
+                    <span className="text-gold mt-1" aria-hidden="true">◆</span>
+                    <span>{h}</span>
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
       {/* Quote Section */}
       <section className="py-20 bg-navy text-cream relative overflow-hidden">
         <div className="container-narrow text-center max-w-3xl mx-auto relative z-10">
           <Reveal>
             <div className="text-peach font-heading text-6xl leading-none mb-2">“</div>
-            <blockquote className="text-2xl sm:text-3xl font-heading font-normal italic text-cream leading-relaxed mb-6">
-              {guruji.quote.text}
+            <blockquote className="mb-6">
+              <p className="text-2xl sm:text-3xl font-devanagari text-cream leading-relaxed">
+                {guruji.quote.text}
+              </p>
+              <p className="mt-3 text-lg font-heading italic text-cream/70">
+                {guruji.quote.translation}
+              </p>
             </blockquote>
             <cite className="not-italic text-sm uppercase tracking-widest text-peach font-medium">
               {guruji.quote.attribution}

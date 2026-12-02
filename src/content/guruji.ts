@@ -16,9 +16,40 @@ export const guruji = {
     { value: '200+', label: 'Students mentored' },
   ],
 
-  // Add a quote here when you have one
+  // ── Biodata ──
+  facts: [
+    { label: 'Born', value: '1985' },
+    { label: 'Village', value: 'Gude, Siolim (शिवोली), Bardez, Goa' },
+    { label: 'Qualification', value: 'Sangeet Visharad (Purna), Akhil Bharatiya Gandharva Mahavidyalaya' },
+    { label: 'All India Radio', value: 'B-High grade artist' },
+  ],
+
+  earlyYears:
+    'Music ran in the family. He is named after his grandfather, the late Shri Tukaram Bitye Govekar, a respected tabla player who accompanied visiting kirtankars, bhajans and natak. As a small child he was found sitting in front of a black-and-white TV, playing along to a Doordarshan concert on two empty Dalda tins. His father taught him his first kayda (धाधा तिट धाधा तीना), and his formal training began soon after.',
+
+  gurus: [
+    { name: 'Late Shri Manohar Kalangutkar', nameMarathi: 'कै. मनोहर कलंगुटकर', detail: 'First tabla lessons from the age of 6' },
+    { name: 'Shri Ratnakar Shetgaonkar', nameMarathi: 'श्री रत्नाकर शेटगावकर', detail: '3 years at Bal Bhavan, Siolim' },
+    { name: 'Late Pt. Maruti Kurdikar', nameMarathi: 'गुरुवर्य कै. पं. मारुती कुर्डीकर', detail: 'Kala Academy Goa and Swami Vivekananda Society, Panaji. Systematic training in tabla, with lessons in pakhawaj, until 2009' },
+    { name: 'Pt. Ramdas Palsule (Pune)', nameMarathi: 'पं. रामदास पळसुले', detail: 'Internationally renowned tabla maestro. Advanced training since 2013' },
+  ],
+
+  teaching: [
+    { period: '2005 – 2013', place: 'Music teacher, People’s High School, Camurlim, Bardez' },
+    { period: '2014', place: 'Joined the Directorate of Art & Culture, Goa. Pragati High School, Verem and Govt. High School, Alto Porvorim' },
+    { period: 'Present', place: 'Music teacher, St. Francis Xavier High School, Siolim' },
+  ],
+
+  highlights: [
+    'Accompanied eminent vocalists and instrumentalists at many renowned sangeet sammelans',
+    'Recorded an album of Ghumat aartis on Goa’s traditional ghumat, bringing pakhawaj bols into ghumat playing',
+    'Performed in kathak and fusion presentations at the international G-20 programme in Goa',
+    'Teaches 40+ students free of charge',
+  ],
+
   quote: {
-    text: 'Add a quote from Guruji here.',
+    text: 'अजून ही मला तबला कळाला नाही आहे, अजूनही प्रयत्न चालू आहे.',
+    translation: 'Even today, I have not fully understood the tabla. The effort continues.',
     attribution: '— Shri Tukaram Bitye Govekar',
   },
 } as const
