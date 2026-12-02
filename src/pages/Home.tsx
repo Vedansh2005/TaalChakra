@@ -29,6 +29,7 @@ const galleryImages = [
   { src: event1, alt: 'Taal Chakra event' },
   { src: gv2, alt: 'Guru Vandana group performance' },
   { src: perf1, alt: 'Student performance' },
+  ...baithakDetails.photos.map((src) => ({ src, alt: 'Taal Chakra masik sabha' })),
 ]
 
 // ── Stat counter sub-component ───────────────────────────────
