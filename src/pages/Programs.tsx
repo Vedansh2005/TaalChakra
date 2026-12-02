@@ -79,6 +79,17 @@ export default function Programs() {
                       Natural Acoustic Performance
                     </div>
                   </div>
+                  <div className="mt-3 grid grid-cols-5 gap-2">
+                    {baithakDetails.photos.map((src) => (
+                      <div key={src} className="aspect-square overflow-hidden rounded-xs bg-navy/5">
+                        <SafeImage
+                          src={src}
+                          alt="Taal Chakra Masik Sabha"
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                    ))}
+                  </div>
                   <div className="mt-3 p-2.5 sm:p-3 bg-blue-grey/50 rounded-xs flex items-center justify-around text-center">
                     <div className="px-1">
                       <span className="font-heading text-lg sm:text-xl font-bold text-navy block">३५+</span>

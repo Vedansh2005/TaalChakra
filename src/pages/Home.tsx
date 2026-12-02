@@ -150,7 +150,7 @@ export default function Home() {
           >
             <span className="w-2 h-2 rounded-full bg-peach animate-ping flex-shrink-0" />
             <span className="font-devanagari text-peach text-xs sm:text-sm font-semibold tracking-wide truncate">
-              ताल चक्र संगीत संस्था · शिरोली, गोवा
+              ताल चक्र संगीत संस्था · शिवोली, गोवा
             </span>
           </motion.div>
 
