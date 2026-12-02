@@ -14,7 +14,7 @@ export const site = {
     headline: 'The story so far',
     paragraphs: [
       'Taal Chakra Sangeet Saunstha began with a simple idea: that Indian classical music deserves to be heard, learned, and carried forward by the next generation.',
-      'Based in Guddem, Siolim, Goa, our group brings together 30 to 40 students who study tabla, vocal music, harmonium, and dance under the guidance of Shri Tukaram Bitye Govekar.',
+      'Based in Guddem, Siolim, Goa, our group brings together 30 to 40 students who learn tabla under the guidance of Shri Tukaram Bitye Govekar.',
       'We believe in teaching with care, knowing each student well, and giving young musicians a stage to perform, learn from one another, and grow in confidence.',
       'Through workshops, monthly baithaks, the annual Guru Vandana, and performances across Goa and beyond, we work to show how rich and diverse Indian classical music truly is.',
     ],

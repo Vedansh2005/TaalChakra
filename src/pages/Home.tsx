@@ -71,7 +71,7 @@ function StatItem({
 }
 
 // ── Hero headline words animation ────────────────────────────
-const heroWords = 'Carrying Indian classical music to the next generation'.split(' ')
+const heroWords = 'Elevating Indian classical music to new heights'.split(' ')
 
 const wordContainer = {
   hidden: { opacity: 0 },
@@ -346,7 +346,7 @@ export default function Home() {
                   </div>
                   <div className="p-3 text-center bg-blue-grey/40 mt-2 rounded-xs">
                     <p className="font-devanagari text-navy text-base font-bold">
-                      श्री. तुकाराम बितये गोवेकर
+                      श्री. तुकाराम बिटये गोवेकर
                     </p>
                     <p className="text-xs text-gold uppercase tracking-widest font-semibold mt-0.5 font-body">
                       Guru & Founder · गुरुवर्य
@@ -360,7 +360,7 @@ export default function Home() {
             <div className="md:col-span-7 space-y-6">
               <Reveal direction="right" delay={0.1}>
                 <span className="text-xs font-body text-gold uppercase tracking-widest font-semibold block mb-1">
-                  Master Vocalist & Tabla Exponent
+                  Tabla Exponent & Guru
                 </span>
                 <h2 className="text-3xl md:text-4xl font-heading font-semibold text-navy leading-snug">
                   {guruji.name}

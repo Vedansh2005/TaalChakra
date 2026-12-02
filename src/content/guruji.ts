@@ -6,7 +6,7 @@ export const guruji = {
   photo: '/images/guruji/guruji-portrait.jpg',
 
   bio: [
-    'Shri Tukaram Bitye Govekar is one of Goa\'s best-known vocalists and tabla players, with over 20+ years of experience in mentoring and teaching Indian classical music.',
+    'Shri Tukaram Bitye Govekar is one of Goa\'s best-known tabla players, with over 20+ years of experience in teaching tabla.',
     'He has mentored more than 200 students over the course of his career, guiding many of them to perform across Goa and beyond.',
     'He has guided Taal Chakra Sangeet Saunstha from the very beginning and teaches every student free of charge.',
   ],

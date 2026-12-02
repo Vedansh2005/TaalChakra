@@ -22,7 +22,7 @@ export default function Guruji() {
             गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः
           </p>
           <p className="mt-4 text-cream/70 text-lg max-w-2xl font-body">
-            Mentoring generations of vocalists and tabla exponents in Goa with selfless devotion.
+            Mentoring generations of tabla players in Goa with selfless devotion.
           </p>
         </div>
       </section>
