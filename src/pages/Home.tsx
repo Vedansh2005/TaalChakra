@@ -22,6 +22,8 @@ import baithak1 from '@/assets/gallery/baithak-01.jpg'
 import event1 from '@/assets/gallery/event-01.jpg'
 import gv2 from '@/assets/gallery/guru-vandana-02.jpg'
 import perf1 from '@/assets/gallery/performance-01.jpg'
+import perf2 from '@/assets/gallery/performance-02.webp'
+import event2 from '@/assets/gallery/event-02.webp'
 
 const galleryImages = [
   { src: gv1, alt: 'Guru Vandana celebration' },
@@ -29,6 +31,8 @@ const galleryImages = [
   { src: event1, alt: 'Taal Chakra event' },
   { src: gv2, alt: 'Guru Vandana group performance' },
   { src: perf1, alt: 'Student performance' },
+  { src: perf2, alt: 'All Goa Tabla Solo Competition grand finale' },
+  { src: event2, alt: 'Guruvarya Shri Tukaram Bitye Govekar shishya parivar' },
   ...baithakDetails.photos.map((src) => ({ src, alt: 'Taal Chakra masik sabha' })),
 ]
 

@@ -29,7 +29,10 @@ export const baithakDetails = {
     },
   ],
   image: '/images/baithaks/baithak-performance.jpg',
-  photos: [2, 3, 4, 5, 6].map((n) => `/images/baithaks/baithak-0${n}.jpg`),
+  photos: [
+    ...[2, 3, 4, 5, 6].map((n) => `/images/baithaks/baithak-0${n}.jpg`),
+    ...[7, 8, 9].map((n) => `/images/baithaks/baithak-0${n}.webp`),
+  ],
   stats: [
     { value: '35+', label: 'Baithaks Completed', labelMarathi: 'बैठका संपन्न' },
     { value: '4–5', label: 'Artists per Baithak', labelMarathi: 'कलाकार प्रति बैठक' },
