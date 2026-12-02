@@ -79,7 +79,7 @@ export default function Programs() {
                       Natural Acoustic Performance
                     </div>
                   </div>
-                  <div className="mt-3 grid grid-cols-4 gap-2">
+                  <div className="mt-3 grid grid-cols-5 gap-2">
                     {baithakDetails.photos.map((src) => (
                       <div key={src} className="aspect-square overflow-hidden rounded-xs bg-navy/5">
                         <SafeImage

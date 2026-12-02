@@ -5,7 +5,7 @@ export const baithakDetails = {
   titleMarathi: 'मासिक संगीत बैठक परंपरा',
   subtitle: 'Intimate acoustic sessions at disciples’ homes across Goa',
   intro:
-    'A cornerstone of Taal Chakra’s tradition is our monthly baithak. Every month, disciples and music lovers gather at a different student\'s home. Without artificial amplification or stage barriers, 4 to 5 artists present vocal, tabla solo, and harmonium lehra in the purest acoustic environment.',
+    'A cornerstone of Taal Chakra’s tradition is our monthly baithak. Every month, disciples and music lovers gather at a different student\'s home. Without artificial amplification or stage barriers, 4 to 5 artists present vocal, tabla solo, and harmonium lehra in the purest acoustic environment. The tradition began with our first baithak on 7 February 2021.',
   highlights: [
     {
       title: '35+ Baithaks Held',
@@ -30,6 +30,8 @@ export const baithakDetails = {
   ],
   image: '/images/baithaks/baithak-performance.jpg',
   photos: [
+    // first baithak, 7 Feb 2021
+    ...[10, 11].map((n) => `/images/baithaks/baithak-${n}.webp`),
     ...[2, 3, 4, 5, 6].map((n) => `/images/baithaks/baithak-0${n}.jpg`),
     ...[7, 8, 9].map((n) => `/images/baithaks/baithak-0${n}.webp`),
   ],
