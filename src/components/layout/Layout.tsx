@@ -5,7 +5,8 @@ import Footer from './Footer'
 
 function PageLoader() {
   return (
-    <div className="min-h-[60vh] flex items-center justify-center bg-cream">
+    // full-screen so the footer stays below the fold while a page chunk loads (avoids CLS)
+    <div className="min-h-screen flex items-center justify-center bg-cream">
       <div className="text-center py-12">
         <div className="w-8 h-8 border-2 border-gold border-t-transparent rounded-full animate-spin mx-auto mb-3" />
         <p className="text-ink/50 text-sm font-body">Loading…</p>
