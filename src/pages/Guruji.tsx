@@ -118,7 +118,7 @@ export default function Guruji() {
 
           <Reveal delay={0.1}>
             <p className="mt-10 text-ink/85 text-lg leading-relaxed font-body max-w-3xl">
-              {guruji.earlyYears}
+              {guruji.summary}
             </p>
           </Reveal>
 

@@ -24,8 +24,8 @@ export const guruji = {
     { label: 'All India Radio', value: 'B-High grade artist' },
   ],
 
-  earlyYears:
-    'Music ran in the family. He is named after his grandfather, the late Shri Tukaram Bitye Govekar, a respected tabla player who accompanied visiting kirtankars, bhajans and natak. As a small child he was found sitting in front of a black-and-white TV, playing along to a Doordarshan concert on two empty Dalda tins. His father taught him his first kayda (धाधा तिट धाधा तीना), and his formal training began soon after.',
+  summary:
+    'Tabla player and music teacher with the Directorate of Art & Culture, Goa, currently teaching at St. Francis Xavier High School, Siolim. He learned tabla from the age of 6, trained for years under the late Pt. Maruti Kurdikar at Kala Academy Goa, and has been a disciple of Pt. Ramdas Palsule (Pune) since 2013. A Sangeet Visharad and an All India Radio B-High grade artist, he has accompanied eminent artists at major sammelans and teaches 40+ students free of charge.',
 
   gurus: [
     { name: 'Late Shri Manohar Kalangutkar', nameMarathi: 'कै. मनोहर कलंगुटकर', detail: 'First tabla lessons from the age of 6' },
