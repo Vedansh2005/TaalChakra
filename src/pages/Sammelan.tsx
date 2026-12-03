@@ -125,9 +125,11 @@ export default function Sammelan() {
                   <h4 className="font-heading font-semibold text-xs sm:text-sm text-navy line-clamp-2 leading-snug">
                     {artist.name}
                   </h4>
-                  <p className="text-[11px] text-ink/60 font-body mt-1">
-                    {artist.bio}
-                  </p>
+                  {artist.bio && (
+                    <p className="text-[11px] text-ink/60 font-body mt-1">
+                      {artist.bio}
+                    </p>
+                  )}
                 </div>
               </Reveal>
             ))}
