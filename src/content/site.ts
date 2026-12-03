@@ -2,7 +2,7 @@
 
 export const site = {
   name: 'Taal Chakra Sangeet Saunstha',
-  nameDevanagari: 'ताल चक्र',
+  shortName: 'Taal Chakra',
   tagline: 'Carrying Indian classical music forward',
   shortDescription:
     'An Indian classical music group from Siolim, Goa — tabla, vocal, harmonium, and dance.',
@@ -33,13 +33,13 @@ export const site = {
 
   // Managing Committee (Official 7 Members as per Government of Goa Registration)
   committee: [
-    { name: 'Chaitanya Prakash Gawas', role: 'President', roleMarathi: 'अध्यक्ष' },
-    { name: 'Preetam Rama Dhuri', role: 'Secretary', roleMarathi: 'सचिव' },
-    { name: 'Abhijit Vasant Chari', role: 'Treasurer', roleMarathi: 'खजिनदार' },
-    { name: 'Bhise Nilkanth Gawas', role: 'Member', roleMarathi: 'सदस्य' },
-    { name: 'Vedansh Sandeep Dhargalkar', role: 'Member', roleMarathi: 'सदस्य' },
-    { name: 'Saideep Gunaji Shetgaonkar', role: 'Member', roleMarathi: 'सदस्य' },
-    { name: 'Ganapati alias Omkar Purushottam Prabhu', role: 'Member', roleMarathi: 'सदस्य' },
+    { name: 'Chaitanya Prakash Gawas', role: 'President' },
+    { name: 'Preetam Rama Dhuri', role: 'Secretary' },
+    { name: 'Abhijit Vasant Chari', role: 'Treasurer' },
+    { name: 'Bhise Nilkanth Gawas', role: 'Member' },
+    { name: 'Vedansh Sandeep Dhargalkar', role: 'Member' },
+    { name: 'Saideep Gunaji Shetgaonkar', role: 'Member' },
+    { name: 'Ganapati alias Omkar Purushottam Prabhu', role: 'Member' },
   ],
 
   // Contact

@@ -25,8 +25,8 @@ export default function Programs() {
           <h1 className="text-display font-heading font-medium tracking-tight mb-2">
             Programs & Activities
           </h1>
-          <p className="font-devanagari text-peach text-2xl md:text-3xl font-medium mb-4">
-            बैठका, संमेलने आणि गुरुपरंपरा
+          <p className="font-heading italic text-peach text-2xl md:text-3xl font-medium mb-4">
+            Baithaks, sammelans and the guru parampara
           </p>
           <p className="text-cream/70 text-base sm:text-lg font-body max-w-2xl mx-auto">
             From acoustic living-room baithaks to landmark state festivals and masterclasses with stalwarts of Indian Classical rhythm.
@@ -37,13 +37,13 @@ export default function Programs() {
               href="#baithaks"
               className="px-4 py-2 text-xs uppercase tracking-wider font-semibold bg-peach/15 text-peach border border-peach/30 rounded-full hover:bg-peach hover:text-navy transition-all"
             >
-              मासिक बैठका (Baithaks)
+              Monthly Baithaks
             </a>
             <a
               href="#sammelans"
               className="px-4 py-2 text-xs uppercase tracking-wider font-semibold bg-peach/15 text-peach border border-peach/30 rounded-full hover:bg-peach hover:text-navy transition-all"
             >
-              आयोजित संमेलने (Sammelans)
+              Sammelans Organised
             </a>
           </div>
         </div>
@@ -57,9 +57,9 @@ export default function Programs() {
               Heritage of Intimate Riyaz
             </span>
             <h2 className="text-h2 font-heading font-semibold text-navy mt-1">
-              {baithakDetails.titleMarathi}
+              {baithakDetails.title}
             </h2>
-            <p className="text-gold font-devanagari text-lg font-medium mt-1">
+            <p className="text-gold font-body text-lg font-medium mt-1">
               {baithakDetails.subtitle}
             </p>
           </div>
@@ -92,18 +92,18 @@ export default function Programs() {
                   </div>
                   <div className="mt-3 p-2.5 sm:p-3 bg-blue-grey/50 rounded-xs flex items-center justify-around text-center">
                     <div className="px-1">
-                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">३५+</span>
-                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">बैठका संपन्न</span>
+                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">35+</span>
+                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">Baithaks held</span>
                     </div>
                     <div className="w-px h-8 bg-navy/10 flex-shrink-0" />
                     <div className="px-1">
-                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">४-५</span>
-                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">कलाकार प्रति बैठक</span>
+                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">4–5</span>
+                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">Artists per baithak</span>
                     </div>
                     <div className="w-px h-8 bg-navy/10 flex-shrink-0" />
                     <div className="px-1">
-                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">१००%</span>
-                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">अकौस्टिक रियाझ</span>
+                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">100%</span>
+                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">Acoustic riyaz</span>
                     </div>
                   </div>
                 </div>
@@ -128,8 +128,8 @@ export default function Programs() {
                     >
                       <CheckCircle2 size={18} className="text-gold flex-shrink-0 mt-0.5" />
                       <div>
-                        <h4 className="font-devanagari text-sm font-semibold text-navy">
-                          {item.titleMarathi}
+                        <h4 className="font-body text-sm font-semibold text-navy">
+                          {item.title}
                         </h4>
                         <p className="text-xs text-ink/70 font-body mt-0.5">
                           {item.desc}
@@ -169,16 +169,13 @@ export default function Programs() {
                     <div className="absolute top-3 left-3 bg-navy text-peach px-2.5 py-1 text-xs font-semibold rounded-xs">
                       {evt.badge}
                     </div>
-                    <div className="absolute bottom-3 right-3 bg-cream/95 text-navy font-devanagari px-3 py-1 text-xs font-bold rounded-xs shadow-xs">
+                    <div className="absolute bottom-3 right-3 bg-cream/95 text-navy font-body px-3 py-1 text-xs font-bold rounded-xs shadow-xs">
                       {evt.yearOrFrequency}
                     </div>
                   </div>
 
                   <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between">
                     <div>
-                      <span className="font-devanagari text-sm text-gold font-bold block mb-1">
-                        {evt.titleMarathi}
-                      </span>
                       <h3 className="font-heading font-semibold text-2xl text-navy group-hover:text-gold transition-colors">
                         {evt.title}
                       </h3>
@@ -232,8 +229,8 @@ export default function Programs() {
                           Inquire to Attend
                         </Button>
                       )}
-                      <span className="text-[11px] text-gold font-devanagari font-semibold">
-                        ताल चक्र सादरीकरण
+                      <span className="text-[11px] text-gold font-body font-semibold">
+                        Presented by Taal Chakra
                       </span>
                     </div>
                   </div>
@@ -255,25 +252,25 @@ export default function Programs() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-10">
             <div className="p-6 rounded-sm bg-navy-dark/50 border border-cream/10 flex flex-col items-center">
               <TanpuraIcon size={34} className="text-peach mb-3" />
-              <h4 className="font-devanagari text-xl font-bold text-cream">गायन</h4>
+              <h4 className="font-heading text-xl font-bold text-cream">Vocal</h4>
               <p className="text-xs uppercase tracking-wider text-peach mt-1">Hindustani Vocal</p>
               <p className="text-xs text-cream/60 mt-2 font-body">Khayal, Tarana, Bhaktigeet & Natyasangeet</p>
             </div>
             <div className="p-6 rounded-sm bg-navy-dark/50 border border-cream/10 flex flex-col items-center">
               <TablaIcon size={34} className="text-peach mb-3" />
-              <h4 className="font-devanagari text-xl font-bold text-cream">वादन</h4>
+              <h4 className="font-heading text-xl font-bold text-cream">Tabla</h4>
               <p className="text-xs uppercase tracking-wider text-peach mt-1">Tabla Solo & Saath</p>
               <p className="text-xs text-cream/60 mt-2 font-body">Farrukhabad, Delhi & Punjab Gharana</p>
             </div>
             <div className="p-6 rounded-sm bg-navy-dark/50 border border-cream/10 flex flex-col items-center">
               <HarmoniumIcon size={34} className="text-peach mb-3" />
-              <h4 className="font-devanagari text-xl font-bold text-cream">संवादिनी</h4>
+              <h4 className="font-heading text-xl font-bold text-cream">Harmonium</h4>
               <p className="text-xs uppercase tracking-wider text-peach mt-1">Harmonium Lehra</p>
               <p className="text-xs text-cream/60 mt-2 font-body">Raga improvisation & intricate fingering</p>
             </div>
             <div className="p-6 rounded-sm bg-navy-dark/50 border border-cream/10 flex flex-col items-center">
               <GhungrooIcon size={34} className="text-peach mb-3" />
-              <h4 className="font-devanagari text-xl font-bold text-cream">नृत्य</h4>
+              <h4 className="font-heading text-xl font-bold text-cream">Dance</h4>
               <p className="text-xs uppercase tracking-wider text-peach mt-1">Kathak Classical</p>
               <p className="text-xs text-cream/60 mt-2 font-body">Tatkār, Chakkars, and expressive Abhinaya</p>
             </div>

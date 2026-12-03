@@ -8,21 +8,20 @@ import Button from '@/components/ui/Button'
 
 interface NavLinkItem {
   label: string
-  labelMarathi: string
   to: string
 }
 
 const navLinks: NavLinkItem[] = [
-  { label: 'Home', labelMarathi: 'मुखपृष्ठ', to: '/' },
-  { label: 'About', labelMarathi: 'परिचय', to: '/about' },
-  { label: 'Guruji', labelMarathi: 'गुरुवर्य', to: '/guruji' },
-  { label: 'Baithaks', labelMarathi: 'बैठका', to: '/#baithaks' },
-  { label: 'Sammelans', labelMarathi: 'संमेलने', to: '/#sammelans' },
-  { label: 'What We Do', labelMarathi: 'उपक्रम', to: '/programs' },
-  { label: 'Students', labelMarathi: 'शिष्य', to: '/students' },
-  { label: 'Gallery', labelMarathi: 'छायाचित्रे', to: '/gallery' },
-  { label: 'Sammelan 2027', labelMarathi: '२०२७', to: '/sammelan' },
-  { label: 'Contact', labelMarathi: 'संपर्क', to: '/contact' },
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Guruji', to: '/guruji' },
+  { label: 'Baithaks', to: '/#baithaks' },
+  { label: 'Sammelans', to: '/#sammelans' },
+  { label: 'What We Do', to: '/programs' },
+  { label: 'Students', to: '/students' },
+  { label: 'Gallery', to: '/gallery' },
+  { label: 'Sammelan 2027', to: '/sammelan' },
+  { label: 'Contact', to: '/contact' },
 ]
 
 export default function Header() {
@@ -113,11 +112,11 @@ export default function Header() {
             {/* Typography text */}
             <div className="flex flex-col justify-center">
               <div className="flex items-baseline gap-2">
-                <span className="font-devanagari text-peach text-lg sm:text-xl md:text-2xl font-bold leading-tight tracking-wide block drop-shadow-xs group-hover:text-peach/90 transition-colors">
-                  {site.nameDevanagari}
+                <span className="font-heading text-peach text-lg sm:text-xl md:text-2xl font-bold leading-tight tracking-wide block drop-shadow-xs group-hover:text-peach/90 transition-colors">
+                  {site.shortName}
                 </span>
-                <span className="hidden xl:inline-block font-devanagari text-cream/70 text-xs font-normal">
-                  संगीत संस्था
+                <span className="hidden xl:inline-block font-body text-cream/70 text-xs font-normal">
+                  Sangeet Saunstha
                 </span>
               </div>
               <span className="text-cream/75 text-[9px] sm:text-[10px] md:text-xs tracking-widest uppercase font-body block font-medium leading-none mt-0.5">
@@ -227,8 +226,8 @@ export default function Header() {
                   className="w-10 h-10 rounded-full border border-peach/40 p-1 bg-navy/60 object-contain"
                 />
                 <div>
-                  <div className="font-devanagari text-peach text-base font-bold leading-tight">
-                    ताल चक्र संगीत संस्था
+                  <div className="font-heading text-peach text-base font-bold leading-tight">
+                    Taal Chakra Sangeet Saunstha
                   </div>
                   <div className="text-[10px] text-cream/60 uppercase tracking-widest font-body">
                     Siolim, Goa · Reg. 149/2025
@@ -272,15 +271,6 @@ export default function Header() {
                       <span className="font-heading text-lg sm:text-xl tracking-wide">
                         {link.label}
                       </span>
-                      <span
-                        className={`font-devanagari text-xs px-2.5 py-0.5 rounded-full ${
-                          isActive
-                            ? 'bg-peach text-navy font-bold shadow-xs'
-                            : 'text-gold/90 bg-gold/15'
-                        }`}
-                      >
-                        {link.labelMarathi}
-                      </span>
                     </button>
                   )
                 })}
@@ -293,7 +283,7 @@ export default function Header() {
                   onClick={() => handleMobileNav('/sammelan#sponsors')}
                   className="w-full py-3 px-4 rounded-sm bg-peach text-navy hover:bg-peach/90 active:bg-peach/80 text-sm font-semibold tracking-wide uppercase transition-colors shadow-md text-center cursor-pointer select-none touch-manipulation block"
                 >
-                  Support Taal Chakra · प्रायोजक व्हा
+                  Support Taal Chakra
                 </button>
               </div>
 

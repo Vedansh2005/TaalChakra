@@ -2,29 +2,24 @@
 
 export const baithakDetails = {
   title: 'Monthly Baithaks',
-  titleMarathi: 'मासिक संगीत बैठक परंपरा',
   subtitle: 'Intimate acoustic sessions at disciples’ homes across Goa',
   intro:
     'A cornerstone of Taal Chakra’s tradition is our monthly baithak. Every month, disciples and music lovers gather at a different student\'s home. Without artificial amplification or stage barriers, 4 to 5 artists present vocal, tabla solo, and harmonium lehra in the purest acoustic environment. The tradition began with our first baithak on 7 February 2021.',
   highlights: [
     {
       title: '35+ Baithaks Held',
-      titleMarathi: '३५+ अखंड बैठका',
       desc: 'An unbroken monthly continuum hosted across Goan villages and towns.',
     },
     {
       title: '4–5 Artists Per Session',
-      titleMarathi: '४-५ कलाकारांची साथसंगत',
       desc: 'Disciples accompany each other on tabla, harmonium, and vocal.',
     },
     {
       title: 'Acoustic Riyaz & Rasik Sabha',
-      titleMarathi: 'नैसर्गिक रियाझ आणि रसिक संवाद',
       desc: 'Close interaction with knowledgeable elders and listeners builds genuine stage poise.',
     },
     {
       title: 'Home-to-Home Legacy',
-      titleMarathi: 'घरोघरी संगीताचा जागर',
       desc: 'Transforming family living rooms into sanctums of classical sangeet.',
     },
   ],
@@ -36,9 +31,9 @@ export const baithakDetails = {
     ...[7, 8, 9].map((n) => `/images/baithaks/baithak-0${n}.webp`),
   ],
   stats: [
-    { value: '35+', label: 'Baithaks Completed', labelMarathi: 'बैठका संपन्न' },
-    { value: '4–5', label: 'Artists per Baithak', labelMarathi: 'कलाकार प्रति बैठक' },
-    { value: '100%', label: 'Acoustic & Pure', labelMarathi: 'नैसर्गिक व विनामूल्य' },
+    { value: '35+', label: 'Baithaks Completed' },
+    { value: '4–5', label: 'Artists per Baithak' },
+    { value: '100%', label: 'Acoustic & Pure' },
   ],
 }
 
@@ -46,7 +41,6 @@ export const baithakDetails = {
 export interface SammelanEvent {
   id: string
   title: string
-  titleMarathi: string
   yearOrFrequency: string
   venue: string
   tagline: string
@@ -61,7 +55,6 @@ export const sammelansOrganized: SammelanEvent[] = [
   {
     id: 'sammelan-2027',
     title: 'Taal Chakra Sangeet Sammelan 2027',
-    titleMarathi: 'ताल चक्र संगीत संमेलन २०२७',
     yearOrFrequency: '3 Jan 2027',
     venue: 'Black Box, Kala Academy, Panaji, Goa',
     tagline: 'A full-day congregation of 21 maestros and disciples under one roof',
@@ -85,7 +78,6 @@ export const sammelansOrganized: SammelanEvent[] = [
   {
     id: 'guru-vandana-annual',
     title: 'Annual Guru Vandana Mahotsav',
-    titleMarathi: 'वार्षिक गुरुवंदना महोत्सव',
     yearOrFrequency: 'Every Guru Purnima · 5+ Years',
     venue: 'Siolim & Cultural Halls, Goa',
     tagline: 'An annual day of continuous offering to Guruji Shri Tukaram Bitye Govekar',
@@ -109,7 +101,6 @@ export const sammelansOrganized: SammelanEvent[] = [
   {
     id: 'statewide-competitions',
     title: 'State & Inter-State Concert Delegations',
-    titleMarathi: 'राज्यस्तरीय व राष्ट्रीय संगीत मंच',
     yearOrFrequency: 'Ongoing Throughout the Year',
     venue: 'Venues Across Goa & Maharashtra',
     tagline: 'Disciples winning accolades in classical sangeet and natak competitions',

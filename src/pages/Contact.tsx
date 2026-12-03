@@ -74,9 +74,6 @@ export default function Contact() {
           <h1 className="text-display font-heading font-medium tracking-tight mb-4">
             Get in Touch
           </h1>
-          <p className="text-peach font-devanagari text-xl md:text-2xl">
-            संपर्क आणि विचारणा
-          </p>
           <p className="mt-4 text-cream/70 text-lg max-w-2xl font-body">
             Whether inquiring about admissions, baithaks, workshops, or supporting the 2027 Sammelan, we would love to hear from you.
           </p>

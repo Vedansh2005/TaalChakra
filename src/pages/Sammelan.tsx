@@ -20,12 +20,9 @@ export default function Sammelan() {
           <span className="inline-block px-3 py-1 bg-peach/15 text-peach border border-peach/30 rounded-sm text-xs font-semibold uppercase tracking-widest mb-4">
             Grand Musical Gathering
           </span>
-          <h1 className="text-display font-heading font-medium tracking-tight mb-4">
+          <h1 className="text-display font-heading font-medium tracking-tight mb-6">
             {sammelan.title}
           </h1>
-          <p className="text-peach font-devanagari text-2xl mb-6">
-            ताल चक्र संगीत संमेलन २०२७
-          </p>
 
           <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-6 text-sm sm:text-base text-cream/90 font-body mb-8">
             <span className="flex items-center gap-2">

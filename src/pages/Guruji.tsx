@@ -18,8 +18,8 @@ export default function Guruji() {
           <h1 className="text-display font-heading font-medium tracking-tight mb-4">
             Our Guruji
           </h1>
-          <p className="text-peach font-devanagari text-xl md:text-2xl">
-            गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः
+          <p className="text-peach font-heading italic text-xl md:text-2xl">
+            The Guru is Brahma, the Guru is Vishnu, the Guru is Maheshwara
           </p>
           <p className="mt-4 text-cream/70 text-lg max-w-2xl font-body">
             Mentoring generations of tabla players in Goa with selfless devotion.
@@ -100,7 +100,7 @@ export default function Guruji() {
           <Reveal>
             <span className="text-xs uppercase tracking-widest text-gold font-semibold">Biodata</span>
             <h2 className="text-h2 font-heading font-semibold text-navy mt-1">
-              परिचय · Journey in Tabla
+              Journey in Tabla
             </h2>
             <div className="heading-line my-6" />
           </Reveal>
@@ -125,13 +125,12 @@ export default function Guruji() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 mt-12">
             <Reveal delay={0.1}>
               <h3 className="text-xl font-heading font-semibold text-navy mb-5">
-                Gurus · <span className="font-devanagari">गुरु परंपरा</span>
+                Gurus
               </h3>
               <ol className="space-y-5 border-l-2 border-gold/40 pl-5">
                 {guruji.gurus.map((g) => (
                   <li key={g.name}>
                     <p className="font-semibold text-navy font-body">{g.name}</p>
-                    <p className="font-devanagari text-gold text-sm">{g.nameMarathi}</p>
                     <p className="text-ink/75 text-sm font-body mt-1">{g.detail}</p>
                   </li>
                 ))}
@@ -140,7 +139,7 @@ export default function Guruji() {
 
             <Reveal delay={0.15}>
               <h3 className="text-xl font-heading font-semibold text-navy mb-5">
-                Teaching · <span className="font-devanagari">अध्यापन</span>
+                Teaching
               </h3>
               <ol className="space-y-5 border-l-2 border-gold/40 pl-5">
                 {guruji.teaching.map((t) => (
@@ -152,7 +151,7 @@ export default function Guruji() {
               </ol>
 
               <h3 className="text-xl font-heading font-semibold text-navy mt-10 mb-5">
-                Highlights · <span className="font-devanagari">कामगिरी</span>
+                Highlights
               </h3>
               <ul className="space-y-3">
                 {guruji.highlights.map((h) => (
@@ -173,11 +172,8 @@ export default function Guruji() {
           <Reveal>
             <div className="text-peach font-heading text-6xl leading-none mb-2">“</div>
             <blockquote className="mb-6">
-              <p className="text-2xl sm:text-3xl font-devanagari text-cream leading-relaxed">
+              <p className="text-2xl sm:text-3xl font-heading italic text-cream leading-relaxed">
                 {guruji.quote.text}
-              </p>
-              <p className="mt-3 text-lg font-heading italic text-cream/70">
-                {guruji.quote.translation}
               </p>
             </blockquote>
             <cite className="not-italic text-sm uppercase tracking-widest text-peach font-medium">

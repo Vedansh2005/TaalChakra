@@ -41,13 +41,11 @@ function StatItem({
   value,
   suffix,
   label,
-  labelMarathi,
   inView,
 }: {
   value: number
   suffix: string
   label: string
-  labelMarathi?: string
   inView: boolean
 }) {
   const count = useCounter(value, 2000, inView)
@@ -58,11 +56,6 @@ function StatItem({
         {count}
         {suffix}
       </p>
-      {labelMarathi && (
-        <p className="font-devanagari text-xs text-gold mt-1 font-medium">
-          {labelMarathi}
-        </p>
-      )}
       <p className="mt-1 text-xs md:text-sm font-body text-cream/70 tracking-wider uppercase font-medium">
         {label}
       </p>
@@ -146,7 +139,7 @@ export default function Home() {
           className="relative z-10 text-center px-5 max-w-4xl pt-20 sm:pt-24"
           style={{ opacity: heroOpacity }}
         >
-          {/* Devanagari Badge */}
+          {/* Location Badge */}
           <motion.div
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
@@ -154,8 +147,8 @@ export default function Home() {
             className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-peach/10 border border-peach/30 backdrop-blur-xs mb-4 sm:mb-6 shadow-sm max-w-full"
           >
             <span className="w-2 h-2 rounded-full bg-peach animate-ping flex-shrink-0" />
-            <span className="font-devanagari text-peach text-xs sm:text-sm font-semibold tracking-wide truncate">
-              ताल चक्र संगीत संस्था · शिवोली, गोवा
+            <span className="font-body text-peach text-xs sm:text-sm font-semibold tracking-wide truncate">
+              Taal Chakra Sangeet Saunstha · Siolim, Goa
             </span>
           </motion.div>
 
@@ -176,14 +169,14 @@ export default function Home() {
             ))}
           </motion.h1>
 
-          {/* Marathi classical quote below title */}
+          {/* Tagline below title */}
           <motion.p
-            className="mt-3 sm:mt-4 font-devanagari text-peach/90 text-lg sm:text-xl md:text-2xl tracking-wide font-medium"
+            className="mt-3 sm:mt-4 font-heading italic text-peach/90 text-lg sm:text-xl md:text-2xl tracking-wide font-medium"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 1.0, duration: 0.6 }}
           >
-            "नाद, ताल आणि लयीचे अविरत चक्र"
+            "The endless cycle of sound, rhythm and tempo"
           </motion.p>
 
           <motion.p
@@ -206,7 +199,7 @@ export default function Home() {
               Sammelan 2027
             </Button>
             <Button to="#about" variant="outline" size="lg">
-              Our Story · संस्था परिचय
+              Our Story
             </Button>
             <Button to="/about" variant="ghost" size="lg" className="text-cream hover:text-peach">
               Learn More →
@@ -246,7 +239,7 @@ export default function Home() {
             <Reveal>
               <div className="heading-line mx-auto mb-4 bg-peach" />
               <span className="text-xs uppercase tracking-widest text-peach font-bold block mb-2 font-body">
-                संस्था परिचय · The Story So Far
+                The Story So Far
               </span>
               <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-cream leading-tight">
                 Roots in Siolim, Devoted to Classical Music
@@ -270,23 +263,19 @@ export default function Home() {
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-10 pt-10 border-t border-cream/10">
                 <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
                   <TanpuraIcon size={26} className="text-peach mb-2" />
-                  <span className="font-devanagari text-cream font-medium text-base">गायन</span>
-                  <span className="text-[11px] text-gold/80 font-body uppercase tracking-wider">Vocal</span>
+                  <span className="font-body text-cream font-medium text-base">Vocal</span>
                 </div>
                 <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
                   <TablaIcon size={26} className="text-peach mb-2" />
-                  <span className="font-devanagari text-cream font-medium text-base">वादन</span>
-                  <span className="text-[11px] text-gold/80 font-body uppercase tracking-wider">Tabla Solo</span>
+                  <span className="font-body text-cream font-medium text-base">Tabla Solo</span>
                 </div>
                 <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
                   <HarmoniumIcon size={26} className="text-peach mb-2" />
-                  <span className="font-devanagari text-cream font-medium text-base">संवादिनी</span>
-                  <span className="text-[11px] text-gold/80 font-body uppercase tracking-wider">Harmonium</span>
+                  <span className="font-body text-cream font-medium text-base">Harmonium</span>
                 </div>
                 <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
                   <GhungrooIcon size={26} className="text-peach mb-2" />
-                  <span className="font-devanagari text-cream font-medium text-base">नृत्य</span>
-                  <span className="text-[11px] text-gold/80 font-body uppercase tracking-wider">Kathak</span>
+                  <span className="font-body text-cream font-medium text-base">Kathak</span>
                 </div>
               </div>
             </Reveal>
@@ -294,8 +283,8 @@ export default function Home() {
             {/* Core Objectives Overview */}
             <Reveal delay={0.35}>
               <div className="mt-12 text-left bg-navy/60 border border-cream/15 p-6 sm:p-8 rounded-sm">
-                <h3 className="font-devanagari text-lg text-peach font-bold mb-4 flex items-center gap-2">
-                  <Sparkles size={18} className="text-peach" /> मुख्य उद्दिष्टे (Core Objectives)
+                <h3 className="font-heading text-lg text-peach font-bold mb-4 flex items-center gap-2">
+                  <Sparkles size={18} className="text-peach" /> Core Objectives
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {site.about.objectives.map((obj, oIdx) => (
@@ -345,11 +334,11 @@ export default function Home() {
                     />
                   </div>
                   <div className="p-3 text-center bg-blue-grey/40 mt-2 rounded-xs">
-                    <p className="font-devanagari text-navy text-base font-bold">
-                      श्री. तुकाराम बिटये गोवेकर
+                    <p className="font-heading text-navy text-base font-bold">
+                      Shri Tukaram Bitye Govekar
                     </p>
                     <p className="text-xs text-gold uppercase tracking-widest font-semibold mt-0.5 font-body">
-                      Guru & Founder · गुरुवर्य
+                      Guru & Founder
                     </p>
                   </div>
                 </div>
@@ -365,8 +354,8 @@ export default function Home() {
                 <h2 className="text-3xl md:text-4xl font-heading font-semibold text-navy leading-snug">
                   {guruji.name}
                 </h2>
-                <div className="inline-block px-3 py-1 bg-peach/15 border border-gold/30 rounded-xs text-navy font-devanagari font-bold text-sm mt-1">
-                  २०+ वर्षांचा अध्यापन व रियाझ अनुभव · 20+ Years Mentoring Experience
+                <div className="inline-block px-3 py-1 bg-peach/15 border border-gold/30 rounded-xs text-navy font-body font-bold text-sm mt-1">
+                  20+ Years Mentoring Experience
                 </div>
 
                 <div className="space-y-4 text-base sm:text-lg font-body text-ink/80 leading-relaxed pt-2">
@@ -423,7 +412,7 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────
-          4. BAITHAKS SHOWCASE (मासिक संगीत बैठका)
+          4. BAITHAKS SHOWCASE
       ───────────────────────────────────────────────────────── */}
       <section
         id="baithaks"
@@ -448,7 +437,7 @@ export default function Home() {
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                     />
                     <div className="absolute top-3 left-3 bg-navy/90 text-peach px-3 py-1 text-xs font-semibold uppercase tracking-wider rounded-xs backdrop-blur-xs">
-                      मासिक बैठक #३५+
+                      35+ Monthly Baithaks
                     </div>
                   </div>
                   <div className="p-3 bg-blue-grey/40 mt-2 rounded-xs flex items-center justify-between text-xs text-ink/75 font-body">
@@ -456,8 +445,8 @@ export default function Home() {
                       <Music size={14} className="text-gold" />
                       Vocal · Tabla · Harmonium
                     </span>
-                    <span className="font-devanagari text-navy font-semibold">
-                      अखंड परंपरा
+                    <span className="font-body text-navy font-semibold">
+                      An unbroken tradition
                     </span>
                   </div>
                 </div>
@@ -471,7 +460,7 @@ export default function Home() {
                   Acoustic Sanctum
                 </span>
                 <h3 className="text-3xl font-heading font-semibold text-navy mt-1">
-                  {baithakDetails.titleMarathi}
+                  {baithakDetails.title}
                 </h3>
                 <p className="mt-3 text-ink/80 text-base sm:text-lg leading-relaxed font-body">
                   {baithakDetails.intro}
@@ -480,8 +469,8 @@ export default function Home() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
                   {baithakDetails.highlights.map((h, i) => (
                     <div key={i} className="p-4 bg-white border border-navy/10 rounded-sm">
-                      <h4 className="font-devanagari font-semibold text-navy text-sm">
-                        {h.titleMarathi}
+                      <h4 className="font-body font-semibold text-navy text-sm">
+                        {h.title}
                       </h4>
                       <p className="font-body text-xs text-ink/70 mt-1 leading-normal">
                         {h.desc}
@@ -545,16 +534,13 @@ export default function Home() {
                     <div className="absolute top-3 left-3 bg-navy text-peach px-2.5 py-1 text-xs font-semibold rounded-xs">
                       {item.badge}
                     </div>
-                    <div className="absolute bottom-3 right-3 bg-cream/95 text-navy font-devanagari px-2.5 py-0.5 text-xs font-semibold rounded-xs shadow-xs">
+                    <div className="absolute bottom-3 right-3 bg-cream/95 text-navy font-body px-2.5 py-0.5 text-xs font-semibold rounded-xs shadow-xs">
                       {item.yearOrFrequency}
                     </div>
                   </div>
 
                   <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between">
                     <div>
-                      <span className="font-devanagari text-xs text-gold font-bold block mb-1">
-                        {item.titleMarathi}
-                      </span>
                       <h3 className="font-heading font-semibold text-2xl text-navy group-hover:text-gold transition-colors">
                         {item.title}
                       </h3>
@@ -614,14 +600,12 @@ export default function Home() {
         <div className="container-narrow">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-y-8">
             {site.stats.map((stat, i) => {
-              const marathiLabels = ['शिष्य संख्या', 'अखंड बैठका', 'गुरुवंदना वर्ष', 'दीक्षित शिष्य']
               return (
                 <StatItem
                   key={stat.label}
                   value={stat.value}
                   suffix={stat.suffix}
                   label={stat.label}
-                  labelMarathi={marathiLabels[i]}
                   inView={statsView.inView}
                 />
               )
@@ -640,15 +624,15 @@ export default function Home() {
         <div className="container-narrow relative z-10 text-center max-w-3xl mx-auto">
           <Reveal>
             <span className="inline-flex items-center gap-2 px-3 py-1 bg-peach/15 text-peach border border-peach/30 rounded-full text-xs font-semibold uppercase tracking-widest mb-4">
-              <Sparkles size={14} /> Grand Gathering · महासंगीत सोहळा
+              <Sparkles size={14} /> Grand Gathering
             </span>
           </Reveal>
           <Reveal delay={0.1}>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-cream leading-tight">
               {sammelan.title}
             </h2>
-            <p className="font-devanagari text-peach text-2xl mt-2 font-medium">
-              ३ जानेवारी २०२७ · कला अकादमी, गोवा
+            <p className="font-heading text-peach text-2xl mt-2 font-medium">
+              3 January 2027 · Kala Academy, Goa
             </p>
           </Reveal>
           <Reveal delay={0.2}>
@@ -708,7 +692,7 @@ export default function Home() {
         <div className="container-narrow max-w-2xl mx-auto text-center">
           <Reveal>
             <h2 className="text-3xl md:text-4xl font-heading font-semibold text-cream">
-              Let's talk · संपर्क साधा
+              Let's talk
             </h2>
           </Reveal>
           <Reveal delay={0.1}>

@@ -50,11 +50,11 @@ export default function Footer() {
                 }}
               />
               <div>
-                <span className="font-devanagari text-peach text-2xl font-bold block">
-                  {site.nameDevanagari}
+                <span className="font-heading text-peach text-2xl font-bold block">
+                  {site.shortName}
                 </span>
                 <span className="text-cream/60 text-xs tracking-widest uppercase font-body block mt-0.5">
-                  संगीत संस्था · Siolim, Goa
+                  Sangeet Saunstha · Siolim, Goa
                 </span>
               </div>
             </Link>

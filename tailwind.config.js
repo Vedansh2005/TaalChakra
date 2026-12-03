@@ -20,7 +20,6 @@ export default {
       fontFamily: {
         heading: ['"Cormorant Garamond"', 'Georgia', 'serif'],
         body: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
-        devanagari: ['"Noto Serif Devanagari"', 'serif'],
       },
       fontSize: {
         'display': ['clamp(2.5rem, 5vw, 4.5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em' }],

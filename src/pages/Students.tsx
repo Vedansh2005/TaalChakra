@@ -34,9 +34,6 @@ export default function Students() {
           <h1 className="text-display font-heading font-medium tracking-tight mb-4">
             Our Students
           </h1>
-          <p className="text-peach font-devanagari text-xl md:text-2xl">
-            शिष्य परंपरा आणि यश
-          </p>
           <p className="mt-4 text-cream/70 text-lg max-w-2xl font-body">
             Meritorious disciples representing Goa at prestigious drama and music competitions across Goa and Maharashtra.
           </p>

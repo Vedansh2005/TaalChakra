@@ -18,8 +18,8 @@ export default function About() {
           <h1 className="text-display font-heading font-medium tracking-tight mb-4">
             {site.about.headline}
           </h1>
-          <p className="text-peach font-devanagari text-xl md:text-2xl">
-            नाद, ताल आणि लयीचे अविरत चक्र
+          <p className="text-peach font-heading italic text-xl md:text-2xl">
+            The endless cycle of sound, rhythm and tempo
           </p>
           <p className="mt-4 text-cream/70 text-lg max-w-2xl font-body">
             {site.shortDescription}
@@ -128,7 +128,7 @@ export default function About() {
           {/* Core Office Bearers (Top 3) */}
           <div className="text-center mb-6">
             <span className="text-xs uppercase tracking-widest text-peach font-bold font-body">
-              मुख्य पदाधिकारी · Executive Office Bearers
+              Executive Office Bearers
             </span>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mb-12">
@@ -142,9 +142,6 @@ export default function About() {
                     <h3 className="text-xl font-heading font-semibold text-cream mb-1">
                       {member.name}
                     </h3>
-                    <p className="font-devanagari text-peach text-sm font-semibold mt-1">
-                      {member.roleMarathi}
-                    </p>
                     <p className="text-xs uppercase tracking-widest text-cream/70 font-medium mt-0.5 font-body">
                       {member.role}
                     </p>
@@ -160,7 +157,7 @@ export default function About() {
           {/* Committee Members (Remaining 4) */}
           <div className="text-center mb-6">
             <span className="text-xs uppercase tracking-widest text-gold font-bold font-body">
-              कार्यकारिणी सदस्य · Executive Members
+              Executive Members
             </span>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -174,9 +171,6 @@ export default function About() {
                     <h4 className="text-base font-heading font-semibold text-cream mb-1 leading-snug">
                       {member.name}
                     </h4>
-                    <p className="font-devanagari text-peach text-xs font-medium mt-1">
-                      {member.roleMarathi}
-                    </p>
                     <p className="text-[11px] uppercase tracking-wider text-cream/60 font-medium font-body">
                       {member.role}
                     </p>

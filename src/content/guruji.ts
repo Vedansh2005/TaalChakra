@@ -19,7 +19,7 @@ export const guruji = {
   // ── Biodata ──
   facts: [
     { label: 'Born', value: '1985' },
-    { label: 'Village', value: 'Gude, Siolim (शिवोली), Bardez, Goa' },
+    { label: 'Village', value: 'Gude, Siolim, Bardez, Goa' },
     { label: 'Qualification', value: 'Sangeet Visharad (Purna), Akhil Bharatiya Gandharva Mahavidyalaya' },
     { label: 'All India Radio', value: 'B-High grade artist' },
   ],
@@ -28,10 +28,10 @@ export const guruji = {
     'Tabla player and music teacher with the Directorate of Art & Culture, Goa, currently teaching at St. Francis Xavier High School, Siolim. He learned tabla from the age of 6, trained for years under the late Pt. Maruti Kurdikar at Kala Academy Goa, and has been a disciple of Pt. Ramdas Palsule (Pune) since 2013. A Sangeet Visharad and an All India Radio B-High grade artist, he has accompanied eminent artists at major sammelans and teaches 40+ students free of charge.',
 
   gurus: [
-    { name: 'Late Shri Manohar Kalangutkar', nameMarathi: 'कै. मनोहर कलंगुटकर', detail: 'First tabla lessons from the age of 6' },
-    { name: 'Shri Ratnakar Shetgaonkar', nameMarathi: 'श्री रत्नाकर शेटगावकर', detail: '3 years at Bal Bhavan, Siolim' },
-    { name: 'Late Pt. Maruti Kurdikar', nameMarathi: 'गुरुवर्य कै. पं. मारुती कुर्डीकर', detail: 'Kala Academy Goa and Swami Vivekananda Society, Panaji. Systematic training in tabla, with lessons in pakhawaj, until 2009' },
-    { name: 'Pt. Ramdas Palsule (Pune)', nameMarathi: 'पं. रामदास पळसुले', detail: 'Internationally renowned tabla maestro. Advanced training since 2013' },
+    { name: 'Late Shri Manohar Kalangutkar', detail: 'First tabla lessons from the age of 6' },
+    { name: 'Shri Ratnakar Shetgaonkar', detail: '3 years at Bal Bhavan, Siolim' },
+    { name: 'Late Pt. Maruti Kurdikar', detail: 'Kala Academy Goa and Swami Vivekananda Society, Panaji. Systematic training in tabla, with lessons in pakhawaj, until 2009' },
+    { name: 'Pt. Ramdas Palsule (Pune)', detail: 'Internationally renowned tabla maestro. Advanced training since 2013' },
   ],
 
   teaching: [
@@ -48,8 +48,7 @@ export const guruji = {
   ],
 
   quote: {
-    text: 'अजून ही मला तबला कळाला नाही आहे, अजूनही प्रयत्न चालू आहे.',
-    translation: 'Even today, I have not fully understood the tabla. The effort continues.',
+    text: 'Even today, I have not fully understood the tabla. The effort continues.',
     attribution: '— Shri Tukaram Bitye Govekar',
   },
 } as const
