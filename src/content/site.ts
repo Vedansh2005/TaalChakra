@@ -50,7 +50,7 @@ export const site = {
     whatsapp: '919130754175',
     instagram: 'https://www.instagram.com/taalchakragoa?knvt=MW0zMHl2ZGVqMnZxbA==',
     mapEmbedUrl:
-      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3843.5!2d73.78!3d15.63!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sSiolim%2C+Goa!5e0!3m2!1sen!2sin!4v1',
+      'https://maps.google.com/maps?q=Siolim,+Goa&z=14&output=embed',
   },
 
   // Stats shown on the homepage — only real numbers

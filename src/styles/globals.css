@@ -33,9 +33,14 @@
   }
 
   /* Prevent horizontal overflow on mobile */
-  img, video, iframe {
+  img, video {
     max-width: 100%;
     height: auto;
+  }
+
+  /* no height:auto here: iframes have no intrinsic ratio, so it collapses map embeds */
+  iframe {
+    max-width: 100%;
   }
 
   /* Better touch targets */
