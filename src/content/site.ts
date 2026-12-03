@@ -5,7 +5,7 @@ export const site = {
   shortName: 'Taal Chakra',
   tagline: 'Carrying Indian classical music forward',
   shortDescription:
-    'An Indian classical music group from Siolim, Goa — tabla, vocal, harmonium, and dance.',
+    'An Indian classical music group from Goa — tabla, vocal, harmonium, and dance.',
   registrationLine:
     'Registered under the Department of Art and Culture, Government of Goa. Reg. No. 149/Goa/2025.',
 
@@ -25,7 +25,9 @@ export const site = {
       'Give young musicians a stage to perform and grow',
     ],
     timeline: [
-      { year: '2020', label: 'Founded in Siolim, Goa' },
+      { year: '2010', label: 'Taal Chakra founded' },
+      { year: '2019', label: 'First Guru Poornima celebration' },
+      { year: '2021', label: 'First monthly baithak, 7 February 2021' },
       { year: '2025', label: 'Registered under the Dept. of Art and Culture, Government of Goa' },
       { year: '2027', label: 'First Sangeet Sammelan at Kala Academy' },
     ],
@@ -63,5 +65,5 @@ export const site = {
 
   // Footer
   footerLine:
-    'Taal Chakra Sangeet Saunstha is an Indian classical music group from Siolim, Goa, dedicated to teaching and performing tabla, vocal, harmonium, and dance.',
+    'Taal Chakra Sangeet Saunstha is an Indian classical music group from Goa, dedicated to teaching and performing tabla, vocal, harmonium, and dance.',
 } as const

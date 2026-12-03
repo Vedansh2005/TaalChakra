@@ -242,7 +242,7 @@ export default function Home() {
                 The Story So Far
               </span>
               <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-cream leading-tight">
-                Roots in Siolim, Devoted to Classical Music
+                Rooted in Tradition, Devoted to Classical Music
               </h2>
               <p className="mt-4 sm:mt-6 text-lg sm:text-xl md:text-2xl font-heading text-cream/90 leading-relaxed italic">
                 "{site.about.paragraphs[0]}"
@@ -389,7 +389,7 @@ export default function Home() {
                       100%
                     </span>
                     <span className="text-xs font-body text-ink/65 uppercase tracking-wider block mt-0.5">
-                      Free Teaching
+                      Selfless, Fee-Free Teaching
                     </span>
                   </div>
                 </div>

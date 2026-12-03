@@ -79,7 +79,7 @@ export const sammelansOrganized: SammelanEvent[] = [
     id: 'guru-vandana-annual',
     title: 'Annual Guru Vandana Mahotsav',
     yearOrFrequency: 'Every Guru Purnima · 5+ Years',
-    venue: 'Siolim & Cultural Halls, Goa',
+    venue: 'Cultural halls across Goa',
     tagline: 'An annual day of continuous offering to Guruji Shri Tukaram Bitye Govekar',
     description: [
       'Celebrated continuously every Guru Purnima for over 5 years. Over 20 distinct solo and group performances take place throughout the day.',

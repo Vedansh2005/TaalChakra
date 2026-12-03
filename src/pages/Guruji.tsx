@@ -69,7 +69,7 @@ export default function Guruji() {
                     <p key={idx}>{paragraph}</p>
                   ))}
                   <p className="text-navy font-medium italic pt-2">
-                    Teaches students free of charge, with the singular goal of nurturing devotion to Indian classical music.
+                    Imparts tabla education free of charge, selflessly nurturing young talent and contributing to the preservation and propagation of Indian classical music.
                   </p>
                 </div>
               </Reveal>

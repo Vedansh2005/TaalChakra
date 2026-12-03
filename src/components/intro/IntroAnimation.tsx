@@ -201,7 +201,7 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
             </p>
 
             <p className="text-gold text-xs sm:text-sm tracking-[0.25em] uppercase font-body mt-2 font-medium">
-              {site.name} · Siolim, Goa
+              {site.name}
             </p>
           </motion.div>
 

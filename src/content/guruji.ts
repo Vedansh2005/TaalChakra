@@ -8,7 +8,7 @@ export const guruji = {
   bio: [
     'Shri Tukaram Bitye Govekar is one of Goa\'s best-known tabla players, with over 20+ years of experience in teaching tabla.',
     'He has mentored more than 200 students over the course of his career, guiding many of them to perform across Goa and beyond.',
-    'He has guided Taal Chakra Sangeet Saunstha from the very beginning and teaches every student free of charge.',
+    'He has guided Taal Chakra Sangeet Saunstha from the very beginning, imparting tabla education free of charge and selflessly nurturing young talent.',
   ],
 
   stats: [
@@ -25,7 +25,7 @@ export const guruji = {
   ],
 
   summary:
-    'Tabla player and music teacher with the Directorate of Art & Culture, Goa, currently teaching at St. Francis Xavier High School, Siolim. He learned tabla from the age of 6, trained for years under the late Pt. Maruti Kurdikar at Kala Academy Goa, and has been a disciple of Pt. Ramdas Palsule (Pune) since 2013. A Sangeet Visharad and an All India Radio B-High grade artist, he has accompanied eminent artists at major sammelans and teaches 40+ students free of charge.',
+    'Tabla player and music teacher with the Directorate of Art & Culture, Goa, currently teaching at St. Francis Xavier High School. He learned tabla from the age of 6, trained for years under the late Pt. Maruti Kurdikar at Kala Academy Goa, and has been a disciple of Pt. Ramdas Palsule (Pune) since 2013. A Sangeet Visharad and an All India Radio B-High grade artist, he has accompanied eminent artists at major sammelans and imparts tabla education to 40+ students free of charge.',
 
   gurus: [
     { name: 'Late Shri Manohar Kalangutkar', detail: 'First tabla lessons from the age of 6' },
@@ -44,7 +44,7 @@ export const guruji = {
     'Accompanied eminent vocalists and instrumentalists at many renowned sangeet sammelans',
     'Recorded an album of Ghumat aartis on Goa’s traditional ghumat, bringing pakhawaj bols into ghumat playing',
     'Performed in kathak and fusion presentations at the international G-20 programme in Goa',
-    'Teaches 40+ students free of charge',
+    'Imparts tabla education free of charge to 40+ students, nurturing young talent and keeping the tradition alive',
   ],
 
   quote: {

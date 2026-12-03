@@ -54,7 +54,7 @@ export default function Footer() {
                   {site.shortName}
                 </span>
                 <span className="text-cream/60 text-xs tracking-widest uppercase font-body block mt-0.5">
-                  Sangeet Saunstha · Siolim, Goa
+                  Sangeet Saunstha
                 </span>
               </div>
             </Link>

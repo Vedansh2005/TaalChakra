@@ -34,7 +34,7 @@ export default function About() {
             <div className="lg:col-span-5">
               <span className="text-xs uppercase tracking-widest text-gold font-semibold">Our Origin</span>
               <h2 className="text-h2 font-heading font-semibold text-navy mt-2 leading-tight">
-                Roots in Siolim, heart in classical tradition
+                A heart for classical tradition
               </h2>
               <div className="mt-6 p-6 bg-blue-grey/60 border-l-2 border-gold rounded-sm">
                 <p className="text-sm italic text-ink/80 leading-relaxed font-body">
