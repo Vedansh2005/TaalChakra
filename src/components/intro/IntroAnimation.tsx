@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useReducedMotion } from 'framer-motion'
 import { site } from '@/content/site'
+import '@fontsource/noto-serif-devanagari/400.css'
+import '@fontsource/noto-serif-devanagari/700.css'
 import {
   TablaIcon,
   TanpuraIcon,
@@ -13,32 +15,32 @@ interface IntroAnimationProps {
   onComplete: () => void
 }
 
-// 16 matras of Teental
+// 16 Matras of Teental in Marathi / Devanagari
 const teentalBeats = [
-  { beat: 1, bol: 'Dha', isSam: true },
-  { beat: 2, bol: 'Dhin' },
-  { beat: 3, bol: 'Dhin' },
-  { beat: 4, bol: 'Dha' },
-  { beat: 5, bol: 'Dha', isTali: true },
-  { beat: 6, bol: 'Dhin' },
-  { beat: 7, bol: 'Dhin' },
-  { beat: 8, bol: 'Dha' },
-  { beat: 9, bol: 'Dha', isKhali: true },
-  { beat: 10, bol: 'Tin' },
-  { beat: 11, bol: 'Tin' },
-  { beat: 12, bol: 'Ta' },
-  { beat: 13, bol: 'Ta', isTali: true },
-  { beat: 14, bol: 'Dhin' },
-  { beat: 15, bol: 'Dhin' },
-  { beat: 16, bol: 'Dha' },
+  { beat: 1, bol: 'धा', isSam: true },
+  { beat: 2, bol: 'धिं' },
+  { beat: 3, bol: 'धिं' },
+  { beat: 4, bol: 'धा' },
+  { beat: 5, bol: 'धा', isTali: true },
+  { beat: 6, bol: 'धिं' },
+  { beat: 7, bol: 'धिं' },
+  { beat: 8, bol: 'धा' },
+  { beat: 9, bol: 'धा', isKhali: true },
+  { beat: 10, bol: 'तिं' },
+  { beat: 11, bol: 'तिं' },
+  { beat: 12, bol: 'ता' },
+  { beat: 13, bol: 'ता', isTali: true },
+  { beat: 14, bol: 'धिं' },
+  { beat: 15, bol: 'धिं' },
+  { beat: 16, bol: 'धा' },
 ]
 
 // The 4 Classical Disciplines of Taal Chakra
 const artForms = [
-  { label: 'Vocal', icon: TanpuraIcon },
-  { label: 'Tabla', icon: TablaIcon },
-  { label: 'Harmonium', icon: HarmoniumIcon },
-  { label: 'Dance', icon: GhungrooIcon },
+  { name: 'गायन', label: 'Vocal', icon: TanpuraIcon },
+  { name: 'वादन', label: 'Tabla', icon: TablaIcon },
+  { name: 'संवादिनी', label: 'Harmonium', icon: HarmoniumIcon },
+  { name: 'नृत्य', label: 'Dance', icon: GhungrooIcon },
 ]
 
 export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
@@ -81,7 +83,7 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
     }
   }, [onComplete, reducedMotion])
 
-  // Calculate circular layout for the 16 bols
+  // Calculate circular layout for the 16 Marathi bols
   const radius = 108 // px from center
 
   const isExiting = phase === 'fading' || phase === 'done'
@@ -105,7 +107,7 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
           {/* Subtle warm radial aura */}
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(235,187,146,0.12)_0%,transparent_70%)] pointer-events-none" />
 
-          {/* ── Central Chakra: Logo + 16 Bols ── */}
+          {/* ── Central Chakra: Logo + 16 Marathi Bols ── */}
           <div className="relative w-72 h-72 sm:w-80 sm:h-80 flex items-center justify-center">
             {/* Circular rhythm ring track */}
             <div className="absolute inset-6 rounded-full border border-gold/20" />
@@ -147,9 +149,9 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
                         : 'bg-gold'
                     }`}
                   />
-                  {/* Bol (Dha, Dhin, Ta, Tin) */}
+                  {/* Marathi Bol (धा, धिं, ता, तिं) */}
                   <span
-                    className={`font-body text-xs sm:text-sm font-semibold transition-all duration-200 ${
+                    className={`font-devanagari text-xs sm:text-sm font-semibold transition-all duration-200 ${
                       isLit
                         ? b.isSam
                           ? 'text-peach font-bold drop-shadow-[0_0_6px_rgba(235,187,146,0.8)]'
@@ -172,13 +174,13 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
             >
               <img
                 src="/images/logo/logo.png"
-                alt="Taal Chakra logo"
+                alt="ताल चक्र बोधचिन्ह"
                 className="w-full h-full object-contain"
               />
             </motion.div>
           </div>
 
-          {/* ── Main Typography Reveal ── */}
+          {/* ── Main Typography Reveal: ताल चक्र ── */}
           <motion.div
             className="text-center mt-3 z-10 px-4"
             initial={{ opacity: 0, y: 12 }}
@@ -188,14 +190,14 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
             }}
             transition={{ duration: 0.5 }}
           >
-            {/* Main Title */}
-            <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl text-peach tracking-wide font-bold drop-shadow-[0_2px_12px_rgba(235,187,146,0.3)]">
-              {site.shortName}
+            {/* Main Devanagari Title */}
+            <h1 className="font-devanagari text-4xl sm:text-5xl md:text-6xl text-peach tracking-wide font-bold drop-shadow-[0_2px_12px_rgba(235,187,146,0.3)]">
+              ताल चक्र
             </h1>
 
-            {/* Tagline */}
-            <p className="font-heading italic text-cream/90 text-base sm:text-lg mt-1 tracking-wider">
-              The endless cycle of sound, rhythm and tempo
+            {/* Sanskrit / Marathi Classical Tagline */}
+            <p className="font-devanagari text-cream/90 text-base sm:text-lg mt-1 tracking-wider">
+              नाद, ताल आणि लयीचे अविरत चक्र
             </p>
 
             <p className="text-gold text-xs sm:text-sm tracking-[0.25em] uppercase font-body mt-2 font-medium">
@@ -223,7 +225,10 @@ export default function IntroAnimation({ onComplete }: IntroAnimationProps) {
                   <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-navy/60 border border-peach/25 flex items-center justify-center shadow-xs">
                     <Icon size={20} className="text-peach" />
                   </div>
-                  <span className="text-xs uppercase tracking-wider text-cream/90 font-body font-medium">
+                  <span className="font-devanagari text-xs text-cream/90 font-medium">
+                    {item.name}
+                  </span>
+                  <span className="text-[10px] uppercase tracking-wider text-gold/80 font-body">
                     {item.label}
                   </span>
                 </div>

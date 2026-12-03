@@ -18,6 +18,7 @@ export default {
         ink: '#1B2430',
       },
       fontFamily: {
+        devanagari: ['"Noto Serif Devanagari"', 'serif'],
         heading: ['"Cormorant Garamond"', 'Georgia', 'serif'],
         body: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
       },
