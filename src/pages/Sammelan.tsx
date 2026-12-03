@@ -119,7 +119,7 @@ export default function Sammelan() {
                     <SafeImage
                       src={artist.photo}
                       alt={artist.name}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
                   <h4 className="font-heading font-semibold text-xs sm:text-sm text-navy line-clamp-2 leading-snug">
