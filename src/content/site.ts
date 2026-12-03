@@ -25,11 +25,31 @@ export const site = {
       'Give young musicians a stage to perform and grow',
     ],
     timeline: [
-      { year: '2010', label: 'Taal Chakra founded' },
-      { year: '2019', label: 'First Guru Poornima celebration' },
-      { year: '2021', label: 'First monthly baithak, 7 February 2021' },
-      { year: '2025', label: 'Registered under the Dept. of Art and Culture, Government of Goa' },
-      { year: '2027', label: 'First Sangeet Sammelan at Kala Academy' },
+      {
+        year: '2010',
+        label: 'The Journey Begins',
+        desc: 'Taal Chakra is founded under the guidance of Shri Tukaram Bitye Govekar, with a handful of devoted disciples.',
+      },
+      {
+        year: '2019',
+        label: 'Our First Guru Poornima',
+        desc: 'Disciples come together to honour Guruji and celebrate the guru–shishya parampara.',
+      },
+      {
+        year: '2021',
+        label: 'The Baithak Tradition Is Born',
+        desc: 'Our first monthly baithak is held on 7 February 2021, beginning an unbroken tradition of home concerts.',
+      },
+      {
+        year: '2025',
+        label: 'Officially Registered',
+        desc: 'Recognised by the Department of Art and Culture, Government of Goa (Reg. No. 149/Goa/2025).',
+      },
+      {
+        year: '2027',
+        label: 'Our First Sangeet Sammelan',
+        desc: 'A full-day festival of Indian classical music at the Black Box, Kala Academy, Panaji.',
+      },
     ],
   },
 

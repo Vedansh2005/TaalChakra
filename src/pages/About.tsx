@@ -109,6 +109,9 @@ export default function About() {
                   <p className="text-xl font-heading text-navy font-semibold">
                     {item.label}
                   </p>
+                  <p className="mt-1 text-ink/70 font-body leading-relaxed">
+                    {item.desc}
+                  </p>
                 </div>
               </Reveal>
             ))}
