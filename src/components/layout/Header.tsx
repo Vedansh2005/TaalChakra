@@ -20,7 +20,7 @@ const navLinks: NavLinkItem[] = [
   { label: 'What We Do', to: '/programs' },
   { label: 'Students', to: '/students' },
   { label: 'Gallery', to: '/gallery' },
-  { label: 'Sammelan 2027', to: '/sammelan' },
+  { label: 'NAADPARVA', to: '/sammelan' },
   { label: 'Contact', to: '/contact' },
 ]
 
@@ -178,7 +178,7 @@ export default function Header() {
               to="/sammelan"
               className="text-xs text-peach hover:text-peach/80 transition-colors font-semibold"
             >
-              2027 Event
+              NAADPARVA
             </Link>
             <button
               onClick={() => setMenuOpen(true)}

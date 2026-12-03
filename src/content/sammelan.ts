@@ -1,7 +1,7 @@
-// Sammelan 2027 — edit all event details here.
+// NAADPARVA 2027 — edit all event details here.
 
 export const sammelan = {
-  title: 'Taal Chakra Sangeet Sammelan',
+  title: 'NAADPARVA',
   date: '3 January 2027',
   dateISO: '2027-01-03',
   time: '10:00 AM to 9:00 PM',
@@ -26,7 +26,7 @@ export const sammelan = {
 
   sponsorship: {
     intro:
-      'The Sangeet Sammelan is made possible by the support of sponsors. If you or your organisation would like to be part of this event, we would be glad to hear from you.',
+      'NAADPARVA is made possible by the support of sponsors. If you or your organisation would like to be part of this event, we would be glad to hear from you.',
     // Put the real PDF in public/docs/ and set e.g. '/docs/proposal.pdf'; the download button stays hidden while this is empty
     proposalPdf: '',
     categories: [

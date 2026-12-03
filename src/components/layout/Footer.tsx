@@ -10,7 +10,7 @@ const footerLinks = [
   { label: 'What We Do', to: '/programs' },
   { label: 'Students', to: '/students' },
   { label: 'Gallery', to: '/gallery' },
-  { label: 'Sammelan 2027', to: '/sammelan' },
+  { label: 'NAADPARVA 2027', to: '/sammelan' },
   { label: 'Contact', to: '/contact' },
 ]
 

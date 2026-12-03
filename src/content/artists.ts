@@ -1,4 +1,4 @@
-// Artists for Sangeet Sammelan 2027 — edit bios and add photos here.
+// Artists for NAADPARVA 2027 — edit bios and add photos here.
 
 export interface Artist {
   id: string

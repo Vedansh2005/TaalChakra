@@ -190,7 +190,7 @@ export default function Home() {
             transition={{ delay: 1.4, duration: 0.6 }}
           >
             <Button to="/sammelan" variant="primary" size="lg">
-              Sammelan 2027
+              NAADPARVA 2027
             </Button>
             <Button to="#about" variant="outline" size="lg">
               Our Story
@@ -587,11 +587,11 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────
-          7. SAMMELAN 2027 BANNER
+          7. NAADPARVA 2027 BANNER
       ───────────────────────────────────────────────────────── */}
       <section
         className="relative bg-navy-dark section-padding overflow-hidden"
-        aria-label="Sammelan 2027"
+        aria-label="NAADPARVA 2027"
       >
         <div className="container-narrow relative z-10 text-center max-w-3xl mx-auto">
           <Reveal>
@@ -620,7 +620,7 @@ export default function Home() {
           <Reveal delay={0.3}>
             <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button to="/sammelan" variant="primary" size="lg">
-                View Sammelan 2027 Details
+                View NAADPARVA Details
               </Button>
               <Button href={getCalendarUrl()} variant="outline" size="lg">
                 <Calendar className="w-5 h-5 mr-2" aria-hidden="true" />
@@ -669,7 +669,7 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-4 text-base sm:text-lg font-body text-cream/70 leading-relaxed">
-              Whether you want to learn, attend our monthly baithaks, collaborate, sponsor the 2027 Sammelan, or simply connect — we would love to hear from you.
+              Whether you want to learn, attend our monthly baithaks, collaborate, sponsor NAADPARVA 2027, or simply connect — we would love to hear from you.
             </p>
           </Reveal>
           <Reveal delay={0.2}>

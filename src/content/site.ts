@@ -47,7 +47,7 @@ export const site = {
       },
       {
         year: '2027',
-        label: 'Our First Sangeet Sammelan',
+        label: 'NAADPARVA, Our First Sammelan',
         desc: 'A full-day festival of Indian classical music at Kala Academy, Panaji.',
       },
     ],

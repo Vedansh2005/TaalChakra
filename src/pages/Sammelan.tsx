@@ -60,7 +60,7 @@ export default function Sammelan() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             <div className="lg:col-span-6">
               <SectionHeading
-                title="Aims of the Sammelan"
+                title="Aims of NAADPARVA"
                 subtitle="A day-long festival bringing together youth and maestros."
                 align="left"
               />
@@ -225,7 +225,7 @@ export default function Sammelan() {
               {sammelan.sponsorship.proposalPdf && (
                 <Button
                   href={sammelan.sponsorship.proposalPdf}
-                  download="Taal_Chakra_Sammelan_Proposal.pdf"
+                  download="NAADPARVA_2027_Proposal.pdf"
                   variant="primary"
                   size="md"
                   className="w-full sm:w-auto flex items-center justify-center gap-2"
