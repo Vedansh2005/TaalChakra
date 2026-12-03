@@ -186,14 +186,20 @@ export default function Sammelan() {
                   <p className="text-cream/80 text-sm mt-3 font-body">
                     {cat.benefits}
                   </p>
+                  {cat.example && (
+                    <p className="text-peach/80 text-sm mt-2 font-heading italic">
+                      Example: {cat.example}
+                    </p>
+                  )}
                 </div>
               </Reveal>
             ))}
 
             {/* Other Sponsors Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {sammelan.sponsorship.categories.slice(1).map((cat, i) => (
-                <Reveal key={i} delay={i * 0.1}>
+              {sammelan.sponsorship.categories.slice(1).map((cat, i, all) => (
+                // odd count: let the last card span both columns
+                <Reveal key={i} delay={i * 0.1} className={all.length % 2 === 1 && i === all.length - 1 ? 'sm:col-span-2' : ''}>
                   <div className="p-6 bg-navy-dark/60 border border-cream/15 rounded-sm hover:border-peach/50 transition-colors h-full flex flex-col justify-between">
                     <div>
                       <h4 className="text-xl font-heading font-semibold text-peach">
@@ -207,6 +213,11 @@ export default function Sammelan() {
                       <p className="text-cream/70 text-xs sm:text-sm mt-2 font-body">
                         {cat.benefits}
                       </p>
+                      {cat.example && (
+                        <p className="text-peach/80 text-xs sm:text-sm mt-2 font-heading italic">
+                          Example: {cat.example}
+                        </p>
+                      )}
                     </div>
                   </div>
                 </Reveal>

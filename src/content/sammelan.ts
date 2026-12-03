@@ -26,37 +26,54 @@ export const sammelan = {
 
   sponsorship: {
     intro:
-      'NAADPARVA is made possible by the support of sponsors. If you or your organisation would like to be part of this event, we would be glad to hear from you.',
+      'NAADPARVA is made possible by the support of sponsors. Here are some of the ways you can support it, and we are happy to adjust them to suit you.',
     // Put the real PDF in public/docs/ and set e.g. '/docs/proposal.pdf'; the download button stays hidden while this is empty
     proposalPdf: '',
     categories: [
       {
         title: 'Title Sponsor',
-        amount: '₹1,50,000',
-        benefits: 'Prominent logo on backdrop, banners, posters, social media, and announcements',
+        amount: '₹50,000',
+        benefits:
+          'Recognition as the principal sponsor, with your company name and logo on the main stage backdrop, banners, posters and key publicity. Mention in digital publicity and event announcements, and an opportunity for a representative to address the gathering, subject to the schedule.',
+        example: '“NAADPARVA 2027, presented by [Sponsor].”',
       },
       {
         title: 'Co-Sponsor',
-        amount: '₹75,000',
-        benefits: 'Logo on backdrop, banners, posters, social media, and announcements',
+        amount: '₹30,000',
+        benefits:
+          'Recognition as Co-Sponsor, with your company name and logo on selected publicity, banners and backdrop. Mention in announcements and social media, and the option of a small display desk at the venue, subject to space and approval.',
+        example: '“NAADPARVA 2027, co-sponsored by [Sponsor].”',
       },
       {
-        title: 'Associate Sponsor',
-        amount: '₹35,000',
-        benefits: 'Logo on banners, posters, social media, and announcements',
+        title: 'Associate / Supporting Sponsor',
+        amount: '₹20,000',
+        benefits:
+          'Company name or logo on selected promotional material, with an acknowledgement during the Sammelan and in our thank-you note after the event.',
+        example: '',
       },
       {
-        title: 'Refreshment Partner',
-        amount: '₹25,000',
-        benefits: 'Logo on banners, social media, and announcements',
+        title: 'Refreshment / Hospitality Partner',
+        amount: '₹15,000',
+        benefits:
+          'Support towards lunch and refreshments for artists, volunteers and guests, in cash or in kind. Recognised as the official Refreshment / Hospitality Partner on selected material and announcements.',
+        example: '“Refreshments supported by [Sponsor].”',
       },
       {
         title: 'Publicity / Media Partner',
-        amount: '₹15,000',
-        benefits: 'Logo on posters, social media, and announcements',
+        amount: '₹10,000',
+        benefits:
+          'Support through publicity, printing, media coverage or promotional services. Recognised as the official Publicity / Media Partner on selected material and announcements.',
+        example: '',
+      },
+      {
+        title: 'Individual Event / Expense Sponsor',
+        amount: '₹5,000',
+        benefits:
+          'You may also support a specific part of the Sammelan. Recognised as official sponsors in banners and other publicity materials.',
+        example: '',
       },
     ],
     customNote:
-      'You can also choose to support a specific item or need for the event. Get in touch and we will work it out together.',
+      'All amounts are proposed contributions. Branding, on-stage acknowledgements and display arrangements will be coordinated with you, and contributions can be made in cash or through bank transfer.',
   },
 } as const
