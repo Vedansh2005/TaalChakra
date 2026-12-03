@@ -14,14 +14,14 @@ export const site = {
     headline: 'The story so far',
     paragraphs: [
       'Taal Chakra Sangeet Saunstha began with a simple idea: that Indian classical music deserves to be heard, learned, and carried forward by the next generation.',
-      'Based in Goa, our group brings together 30 to 40 students who learn tabla under the guidance of Shri Tukaram Bitye Govekar.',
+      'Based in Goa, our group brings together 40+ students who learn tabla under the guidance of Shri Tukaram Bitye Govekar.',
       'We believe in teaching by knowing each student well, and giving young musicians a stage to perform, learn from one another, and grow in confidence.',
-      'Through workshops, monthly baithaks, the annual Guru Vandana, and performances across Goa and beyond, we work to show how rich and diverse Indian classical music truly is.',
+      'Through workshops, monthly baithaks, the annual Guru Vandana, NAADPARVA, and performances across Goa and beyond, we work to show how rich and diverse Indian classical music truly is.',
     ],
     objectives: [
       'Carry Indian classical music to the next level',
       'Teach students with care and understand them as individuals',
-      'Show the diversity of Indian classical music — vocal, tabla, harmonium, songs, and dance',
+      'Preserve the diversity of Indian classical music',
       'Give young musicians a stage to perform and grow',
     ],
     timeline: [
@@ -77,7 +77,7 @@ export const site = {
 
   // Stats shown on the homepage — only real numbers
   stats: [
-    { value: 30, suffix: '+', label: 'Students' },
+    { value: 40, suffix: '+', label: 'Students' },
     { value: 35, suffix: '+', label: 'Baithaks held' },
     { value: 8, suffix: '+', label: 'Years of Guru Vandana' },
     { value: 100, suffix: '+', label: 'Students mentored by Guruji' },

@@ -69,7 +69,7 @@ export default function About() {
         <div className="container-narrow">
           <SectionHeading
             title="Our Objectives"
-            subtitle="The principles that guide our music teaching and cultural efforts."
+            subtitle="The values at the heart of everything we teach, perform and celebrate."
             align="left"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10">
