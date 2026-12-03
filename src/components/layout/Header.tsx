@@ -16,11 +16,10 @@ const navLinks: NavLinkItem[] = [
   { label: 'About', to: '/about' },
   { label: 'Guruji', to: '/guruji' },
   { label: 'Baithaks', to: '/#baithaks' },
-  { label: 'Sammelans', to: '/#sammelans' },
+  { label: 'NAADPARVA', to: '/sammelan' },
   { label: 'What We Do', to: '/programs' },
   { label: 'Students', to: '/students' },
   { label: 'Gallery', to: '/gallery' },
-  { label: 'NAADPARVA', to: '/sammelan' },
   { label: 'Contact', to: '/contact' },
 ]
 
@@ -165,13 +164,6 @@ export default function Header() {
               className="text-xs text-cream/85 hover:text-peach transition-colors font-medium"
             >
               Baithaks
-            </Link>
-            <span className="text-cream/30">•</span>
-            <Link
-              to="/#sammelans"
-              className="text-xs text-cream/85 hover:text-peach transition-colors font-medium"
-            >
-              Sammelans
             </Link>
             <span className="text-cream/30">•</span>
             <Link
