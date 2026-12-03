@@ -140,7 +140,7 @@ export default function Sammelan() {
         <div className="container-narrow">
           <SectionHeading
             title="The Venue"
-            subtitle="Black Box, Kala Academy — Goa's premier cultural center."
+            subtitle="Kala Academy, Panaji — Goa's premier cultural center."
           />
           <div className="mt-8 rounded-sm overflow-hidden border border-navy/15 shadow-sm aspect-[16/9] max-h-[420px]">
             <iframe

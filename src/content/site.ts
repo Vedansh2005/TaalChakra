@@ -5,7 +5,7 @@ export const site = {
   shortName: 'Taal Chakra',
   tagline: 'Carrying Indian classical music forward',
   shortDescription:
-    'An Indian classical music group from Goa — tabla, vocal, harmonium, and dance.',
+    'An Indian classical music saunstha from Goa.',
   registrationLine:
     'Registered under the Department of Art and Culture, Government of Goa. Reg. No. 149/Goa/2025.',
 
@@ -14,8 +14,8 @@ export const site = {
     headline: 'The story so far',
     paragraphs: [
       'Taal Chakra Sangeet Saunstha began with a simple idea: that Indian classical music deserves to be heard, learned, and carried forward by the next generation.',
-      'Based in Guddem, Siolim, Goa, our group brings together 30 to 40 students who learn tabla under the guidance of Shri Tukaram Bitye Govekar.',
-      'We believe in teaching with care, knowing each student well, and giving young musicians a stage to perform, learn from one another, and grow in confidence.',
+      'Based in Goa, our group brings together 30 to 40 students who learn tabla under the guidance of Shri Tukaram Bitye Govekar.',
+      'We believe in teaching by knowing each student well, and giving young musicians a stage to perform, learn from one another, and grow in confidence.',
       'Through workshops, monthly baithaks, the annual Guru Vandana, and performances across Goa and beyond, we work to show how rich and diverse Indian classical music truly is.',
     ],
     objectives: [
@@ -48,7 +48,7 @@ export const site = {
       {
         year: '2027',
         label: 'Our First Sangeet Sammelan',
-        desc: 'A full-day festival of Indian classical music at the Black Box, Kala Academy, Panaji.',
+        desc: 'A full-day festival of Indian classical music at Kala Academy, Panaji.',
       },
     ],
   },
@@ -79,8 +79,8 @@ export const site = {
   stats: [
     { value: 30, suffix: '+', label: 'Students' },
     { value: 35, suffix: '+', label: 'Baithaks held' },
-    { value: 5, suffix: '', label: 'Years of Guru Vandana' },
-    { value: 200, suffix: '+', label: 'Students mentored by Guruji' },
+    { value: 8, suffix: '+', label: 'Years of Guru Vandana' },
+    { value: 100, suffix: '+', label: 'Students mentored by Guruji' },
   ],
 
   // Footer

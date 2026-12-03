@@ -29,7 +29,7 @@ export default function Programs() {
             Baithaks, sammelans and the guru parampara
           </p>
           <p className="text-cream/70 text-base sm:text-lg font-body max-w-2xl mx-auto">
-            From acoustic living-room baithaks to landmark state festivals and masterclasses with stalwarts of Indian Classical rhythm.
+            From intimate home baithaks to landmark festivals and masterclasses with stalwarts of Indian Classical rhythm.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 sm:gap-4 mt-6 sm:mt-8">
@@ -76,7 +76,7 @@ export default function Programs() {
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute bottom-3 left-3 bg-navy-dark/90 text-peach text-xs font-semibold px-3 py-1 rounded-xs backdrop-blur-xs">
-                      Natural Acoustic Performance
+                      Monthly Baithak
                     </div>
                   </div>
                   <div className="mt-3 grid grid-cols-5 gap-2">
@@ -102,8 +102,8 @@ export default function Programs() {
                     </div>
                     <div className="w-px h-8 bg-navy/10 flex-shrink-0" />
                     <div className="px-1">
-                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">100%</span>
-                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">Acoustic riyaz</span>
+                      <span className="font-heading text-lg sm:text-xl font-bold text-navy block">2021</span>
+                      <span className="text-[10px] sm:text-[11px] text-ink/70 uppercase leading-tight block">Running since</span>
                     </div>
                   </div>
                 </div>
@@ -222,7 +222,7 @@ export default function Programs() {
                     <div className="mt-6 pt-4 border-t border-navy/10 flex items-center justify-between">
                       {evt.id === 'sammelan-2027' ? (
                         <Button to="/sammelan" variant="primary" size="sm">
-                          View Sammelan 2027 →
+                          Explore →
                         </Button>
                       ) : (
                         <Button to="/contact" variant="outline" size="sm">

@@ -2,9 +2,9 @@
 
 export const baithakDetails = {
   title: 'Monthly Baithaks',
-  subtitle: 'Intimate acoustic sessions at disciples’ homes across Goa',
+  subtitle: 'Intimate monthly performances at disciples’ homes across Goa',
   intro:
-    'A cornerstone of Taal Chakra’s tradition is our monthly baithak. Every month, disciples and music lovers gather at a different student\'s home. Without artificial amplification or stage barriers, 4 to 5 artists present vocal, tabla solo, and harmonium lehra in the purest acoustic environment. The tradition began with our first baithak on 7 February 2021.',
+    'A cornerstone of Taal Chakra’s tradition is our monthly baithak. Every month, disciples and music lovers gather at a different student\'s home, where 4 to 5 student artists perform vocal and instrumental solos. The tradition began with our first baithak on 7 February 2021.',
   highlights: [
     {
       title: '35+ Baithaks Held',
@@ -12,10 +12,10 @@ export const baithakDetails = {
     },
     {
       title: '4–5 Artists Per Session',
-      desc: 'Disciples accompany each other on tabla, harmonium, and vocal.',
+      desc: 'Disciples perform with each other on tabla, harmonium, and vocal.',
     },
     {
-      title: 'Acoustic Riyaz & Rasik Sabha',
+      title: 'Riyaz & Rasik Sabha',
       desc: 'Close interaction with knowledgeable elders and listeners builds genuine stage poise.',
     },
     {
@@ -33,7 +33,7 @@ export const baithakDetails = {
   stats: [
     { value: '35+', label: 'Baithaks Completed' },
     { value: '4–5', label: 'Artists per Baithak' },
-    { value: '100%', label: 'Acoustic & Pure' },
+    { value: '2021', label: 'Running Since' },
   ],
 }
 
@@ -54,9 +54,9 @@ export interface SammelanEvent {
 export const sammelansOrganized: SammelanEvent[] = [
   {
     id: 'sammelan-2027',
-    title: 'Taal Chakra Sangeet Sammelan 2027',
+    title: 'NAADPARVA',
     yearOrFrequency: '3 Jan 2027',
-    venue: 'Black Box, Kala Academy, Panaji, Goa',
+    venue: 'Kala Academy, Panaji, Goa',
     tagline: 'A full-day congregation of 21 maestros and disciples under one roof',
     description: [
       'The flagship festival taking Goan classical talent to a grand auditorium stage. Featuring vocal recitals, tabla solos, harmonium jugalbandi, and classical dance.',
@@ -70,52 +70,32 @@ export const sammelansOrganized: SammelanEvent[] = [
       { value: '5', label: 'Art Forms' },
     ],
     highlights: [
-      '21 Accomplished & Rising Artists',
-      'Vocal, Tabla Solo, Harmonium, Classical Dance',
-      'Hosted at Goa\'s premier cultural landmark: Kala Academy',
+      'A celebration of Indian classical music for rasikas of all ages',
+      'Young disciples share the stage with senior and invited artists',
+      'A day of music that brings the whole Taal Chakra family together',
     ],
   },
   {
     id: 'guru-vandana-annual',
-    title: 'Annual Guru Vandana Mahotsav',
-    yearOrFrequency: 'Every Guru Purnima · 5+ Years',
+    title: 'Guru Vandana',
+    yearOrFrequency: 'Every Guru Purnima · 8+ Years',
     venue: 'Cultural halls across Goa',
     tagline: 'An annual day of continuous offering to Guruji Shri Tukaram Bitye Govekar',
     description: [
-      'Celebrated continuously every Guru Purnima for over 5 years. Over 20 distinct solo and group performances take place throughout the day.',
+      'Celebrated continuously every Guru Purnima for over 8 years. Over 20 distinct solo and group performances take place throughout the day.',
       'Every single disciple — from the youngest beginner to advanced accompanists — prepares an arpan (musical offering) on tabla, vocal, or harmonium.',
     ],
     image: '/images/guru-vandana/guru-vandana-group-1.jpg',
     badge: 'Annual Tradition',
     stats: [
-      { value: '5+', label: 'Years Running' },
+      { value: '8+', label: 'Years Running' },
       { value: '~20', label: 'Performances in One Day' },
       { value: '100%', label: 'Student Disciples' },
     ],
     highlights: [
-      'Day-long musical arpan to Guruji',
-      'Solo tabla presentations, stuti, and choral vandana',
-      'Community feast (prasad) and blessings',
-    ],
-  },
-  {
-    id: 'statewide-competitions',
-    title: 'State & Inter-State Concert Delegations',
-    yearOrFrequency: 'Ongoing Throughout the Year',
-    venue: 'Venues Across Goa & Maharashtra',
-    tagline: 'Disciples winning accolades in classical sangeet and natak competitions',
-    description: [
-      'Taal Chakra students regularly represent Goa at celebrated Sangeet Natak and classical music tournaments, consistently winning "Best Accompanist" and top prize honours.',
-    ],
-    image: '/images/performances/stage-performance.jpg',
-    badge: 'Excellence',
-    stats: [
-      { value: 'Goa & MH', label: 'Circuit' },
-      { value: 'Multiple', label: 'Gold & Best Accompanist Awards' },
-    ],
-    highlights: [
-      'Best Tabla Accompanist trophies in drama festivals',
-      'Solo stage concerts in Pune, Mumbai, and Goa',
+      'A heartfelt tribute to Guruji from all his disciples',
+      'Every disciple offers their art in gratitude to the guru',
+      'A celebration of the guru–shishya parampara and Guruji’s blessings',
     ],
   },
 ]

@@ -3,12 +3,6 @@ import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { Calendar, MapPin, Music, Sparkles, ArrowRight } from 'lucide-react'
 import { Reveal, Button, SectionHeading, SafeImage } from '@/components/ui'
-import {
-  TablaIcon,
-  TanpuraIcon,
-  HarmoniumIcon,
-  GhungrooIcon,
-} from '@/components/ui/InstrumentIcons'
 import { useInView, useCounter } from '@/hooks'
 import { site } from '@/content/site'
 import { guruji } from '@/content/guruji'
@@ -242,7 +236,7 @@ export default function Home() {
                 The Story So Far
               </span>
               <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-cream leading-tight">
-                Rooted in Tradition, Devoted to Classical Music
+                Rooted in Tradition, United by Rhythm
               </h2>
               <p className="mt-4 sm:mt-6 text-lg sm:text-xl md:text-2xl font-heading text-cream/90 leading-relaxed italic">
                 "{site.about.paragraphs[0]}"
@@ -258,41 +252,19 @@ export default function Home() {
               </p>
             </Reveal>
 
-            {/* 4 Pillars with Indian Classical Instrument icons */}
-            <Reveal delay={0.25}>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-10 pt-10 border-t border-cream/10">
-                <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
-                  <TanpuraIcon size={26} className="text-peach mb-2" />
-                  <span className="font-body text-cream font-medium text-base">Vocal</span>
-                </div>
-                <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
-                  <TablaIcon size={26} className="text-peach mb-2" />
-                  <span className="font-body text-cream font-medium text-base">Tabla Solo</span>
-                </div>
-                <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
-                  <HarmoniumIcon size={26} className="text-peach mb-2" />
-                  <span className="font-body text-cream font-medium text-base">Harmonium</span>
-                </div>
-                <div className="flex flex-col items-center p-3 rounded-sm bg-navy/50 border border-cream/10">
-                  <GhungrooIcon size={26} className="text-peach mb-2" />
-                  <span className="font-body text-cream font-medium text-base">Kathak</span>
-                </div>
-              </div>
-            </Reveal>
-
             {/* Core Objectives Overview */}
             <Reveal delay={0.35}>
               <div className="mt-12 text-left bg-navy/60 border border-cream/15 p-6 sm:p-8 rounded-sm">
-                <h3 className="font-heading text-lg text-peach font-bold mb-4 flex items-center gap-2">
-                  <Sparkles size={18} className="text-peach" /> Core Objectives
+                <h3 className="font-heading text-xl sm:text-2xl text-peach font-bold mb-5 flex items-center gap-2">
+                  <Sparkles size={20} className="text-peach" /> Core Objectives
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {site.about.objectives.map((obj, oIdx) => (
                     <div key={oIdx} className="flex items-start gap-2.5">
-                      <span className="w-5 h-5 rounded-full bg-peach/20 text-peach flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">
+                      <span className="w-6 h-6 rounded-full bg-peach/20 text-peach flex items-center justify-center text-sm font-bold flex-shrink-0 mt-0.5">
                         {oIdx + 1}
                       </span>
-                      <p className="text-sm text-cream/80 font-body">
+                      <p className="text-base sm:text-lg text-cream/85 font-body">
                         {obj}
                       </p>
                     </div>
@@ -378,7 +350,7 @@ export default function Home() {
                   </div>
                   <div>
                     <span className="text-3xl sm:text-4xl font-heading font-bold text-navy block">
-                      200+
+                      100+
                     </span>
                     <span className="text-xs font-body text-ink/65 uppercase tracking-wider block mt-0.5">
                       Students Guided
@@ -422,7 +394,7 @@ export default function Home() {
         <div className="container-narrow">
           <SectionHeading
             title="Monthly Baithaks"
-            subtitle="The living heartbeat of Taal Chakra: intimate acoustic riyaz at disciples' homes across Goa."
+            subtitle="The living heartbeat of Taal Chakra: monthly performances at disciples' homes across Goa."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mt-12">
@@ -457,7 +429,7 @@ export default function Home() {
             <div className="lg:col-span-6 space-y-6">
               <Reveal direction="right">
                 <span className="text-xs uppercase tracking-widest text-gold font-semibold font-body">
-                  Acoustic Sanctum
+                  Monthly Tradition
                 </span>
                 <h3 className="text-3xl font-heading font-semibold text-navy mt-1">
                   {baithakDetails.title}
@@ -567,7 +539,7 @@ export default function Home() {
                     <div className="mt-6 pt-4 border-t border-navy/10 flex items-center justify-between">
                       {item.id === 'sammelan-2027' ? (
                         <Button to="/sammelan" variant="secondary" size="sm">
-                          Explore Sammelan 2027 →
+                          Explore →
                         </Button>
                       ) : (
                         <Link

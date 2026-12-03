@@ -5,7 +5,7 @@ export const sammelan = {
   date: '3 January 2027',
   dateISO: '2027-01-03',
   time: '10:00 AM to 9:00 PM',
-  venue: 'Black Box, Kala Academy, Goa',
+  venue: 'Kala Academy, Goa',
   venueMapUrl:
     'https://maps.google.com/maps?q=Kala+Academy,+Campal,+Panaji,+Goa&z=16&output=embed',
 
