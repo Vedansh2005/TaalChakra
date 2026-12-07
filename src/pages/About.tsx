@@ -139,9 +139,12 @@ export default function About() {
               <Reveal key={idx} delay={idx * 0.1}>
                 <div className="p-7 border border-peach/30 rounded-sm bg-navy-dark/70 text-center shadow-md hover:border-peach transition-all h-full flex flex-col justify-between">
                   <div>
-                    <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-peach/20 border border-peach/40 flex items-center justify-center font-heading text-2xl font-bold text-peach">
-                      {member.name.charAt(0)}
-                    </div>
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      loading="lazy"
+                      className="w-28 h-28 mx-auto mb-4 rounded-full object-cover border-2 border-peach/60 bg-peach/20"
+                    />
                     <h3 className="text-xl font-heading font-semibold text-cream mb-1">
                       {member.name}
                     </h3>
@@ -168,9 +171,12 @@ export default function About() {
               <Reveal key={idx + 3} delay={(idx + 3) * 0.08}>
                 <div className="p-6 border border-cream/15 rounded-sm bg-navy-dark/40 text-center hover:border-gold/60 transition-all h-full flex flex-col justify-between">
                   <div>
-                    <div className="w-12 h-12 mx-auto mb-3 rounded-full bg-gold/15 flex items-center justify-center font-heading text-lg font-bold text-gold">
-                      {member.name.charAt(0)}
-                    </div>
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      loading="lazy"
+                      className="w-24 h-24 mx-auto mb-3 rounded-full object-cover border-2 border-gold/50 bg-gold/15"
+                    />
                     <h4 className="text-base font-heading font-semibold text-cream mb-1 leading-snug">
                       {member.name}
                     </h4>

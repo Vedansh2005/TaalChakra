@@ -55,13 +55,13 @@ export const site = {
 
   // Managing Committee (Official 7 Members as per Government of Goa Registration)
   committee: [
-    { name: 'Chaitanya Prakash Gawas', role: 'President' },
-    { name: 'Preetam Rama Dhuri', role: 'Secretary' },
-    { name: 'Abhijit Vasant Chari', role: 'Treasurer' },
-    { name: 'Bhise Nilkanth Gawas', role: 'Member' },
-    { name: 'Vedansh Sandeep Dhargalkar', role: 'Member' },
-    { name: 'Saideep Gunaji Shetgaonkar', role: 'Member' },
-    { name: 'Ganapati alias Omkar Purushottam Prabhu', role: 'Member' },
+    { name: 'Chaitanya Prakash Gawas', role: 'President', photo: '/images/committee/chaitanya.jpg' },
+    { name: 'Preetam Rama Dhuri', role: 'Secretary', photo: '/images/committee/preetam.jpg' },
+    { name: 'Abhijit Vasant Chari', role: 'Treasurer', photo: '/images/committee/abhijit.jpg' },
+    { name: 'Bhise Nilkanth Gawas', role: 'Member', photo: '/images/committee/bhise.jpg' },
+    { name: 'Vedansh Sandeep Dhargalkar', role: 'Member', photo: '/images/committee/vedansh.jpg' },
+    { name: 'Saideep Gunaji Shetgaonkar', role: 'Member', photo: '/images/committee/saideep.jpg' },
+    { name: 'Ganapati alias Omkar Purushottam Prabhu', role: 'Member', photo: '/images/committee/ganapati.jpg' },
   ],
 
   // Contact
