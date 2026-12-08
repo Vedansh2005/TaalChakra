@@ -65,4 +65,11 @@ export const students: Student[] = [
     achievements: ['Merit performer in youth music platforms and cultural assemblies'],
     bio: 'Promising young disciple mastering traditional Farukhabad repertoire.',
   },
+  {
+    id: 'chaitanya-gawas',
+    name: 'Chaitanya Gawas',
+    photo: '/images/students/chaitanya-gawas.jpg',
+    achievements: ['Merit performer in music events in Goa and outside'],
+    bio: 'Dedicated disciple and active tabla performer on classical stages.',
+  },
 ]
