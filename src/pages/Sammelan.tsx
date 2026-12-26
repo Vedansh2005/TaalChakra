@@ -1,5 +1,5 @@
 import { Calendar, Download, MapPin, Clock } from 'lucide-react'
-import { Reveal, SectionHeading, SafeImage, Button } from '@/components/ui'
+import { Reveal, SectionHeading, SafeImage, Button, PosterSlider } from '@/components/ui'
 import { sammelan } from '@/content/sammelan'
 import { artists } from '@/content/artists'
 import { getCalendarUrl } from '@/utils/seo'
@@ -99,6 +99,16 @@ export default function Sammelan() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Posters */}
+      <section className="pb-16 sm:pb-20">
+        <div className="container-narrow">
+          <SectionHeading title="Event Posters" />
+          <div className="mt-8">
+            <PosterSlider posters={sammelan.posters} />
           </div>
         </div>
       </section>
