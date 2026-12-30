@@ -48,7 +48,7 @@ export const site = {
       {
         year: '2027',
         label: 'NAADPARVA, Our First Sammelan',
-        desc: 'A full-day festival of Indian classical music at Kala Academy, Panaji.',
+        desc: 'A full-day festival of Indian classical music at the Black Box, Kala Academy, Panaji.',
       },
     ],
   },

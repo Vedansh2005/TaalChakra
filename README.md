@@ -41,7 +41,7 @@ All text on the website is kept in simple, clearly labeled files inside the **`s
 | **`src/content/guruji.ts`** | Guruji's name, title, biography paragraphs, years of experience, number of students mentored, and Guruji's quote. |
 | **`src/content/programs.ts`** | Details of musical workshops, monthly baithaks, annual Guru Vandana, and stage performances. |
 | **`src/content/students.ts`** | List of students, their bios, achievements, and competition prizes. |
-| **`src/content/artists.ts`** | The 21 performing artists for the Sangeet Sammelan 2027 and their short bios. |
+| **`src/content/artists.ts`** | The performing artists for the Sangeet Sammelan 2027 and their short bios. |
 | **`src/content/sammelan.ts`** | Sammelan event date, time, venue, Google Maps link, objectives, sponsorship tiers, and the flag to show/hide sponsorship amounts (`showSponsorshipAmounts: true/false`). |
 | **`src/content/gallery.ts`** | Gallery category filters (Workshops, Baithaks, Guru Vandana, Performances, Events). |
 | **`src/content/social.ts`** | Links to Instagram, YouTube, Facebook, and WhatsApp. |
@@ -66,7 +66,7 @@ public/images/
 ├── baithaks/        <- Monthly baithak photos
 ├── guru-vandana/    <- Annual Guru Vandana celebration photos
 ├── students/        <- Individual student portraits
-├── artists/         <- 21 Sammelan artists photos
+├── artists/         <- Sammelan artists photos
 └── performances/    <- Stage performance photos
 ```
 

@@ -56,8 +56,8 @@ export const sammelansOrganized: SammelanEvent[] = [
     id: 'sammelan-2027',
     title: 'NAADPARVA',
     yearOrFrequency: '3 Jan 2027',
-    venue: 'Kala Academy, Panaji, Goa',
-    tagline: 'A full-day congregation of 21 maestros and disciples under one roof',
+    venue: 'Black Box, Kala Academy, Panaji, Goa',
+    tagline: 'A full-day congregation of 23 maestros and disciples under one roof',
     description: [
       'The flagship festival taking Goan classical talent to a grand auditorium stage. Featuring vocal recitals, tabla solos, harmonium jugalbandi, and classical dance.',
       'Designed specifically so young disciples share the spotlight directly with senior invited maestros before hundreds of rasikas.',
@@ -65,7 +65,7 @@ export const sammelansOrganized: SammelanEvent[] = [
     image: '/images/events/sammelan-2027-tabla.jpg',
     badge: 'Flagship Event',
     stats: [
-      { value: '21', label: 'Performing Artists' },
+      { value: '23', label: 'Performing Artists' },
       { value: '11', label: 'Hours (10 AM – 9 PM)' },
       { value: '5', label: 'Art Forms' },
     ],

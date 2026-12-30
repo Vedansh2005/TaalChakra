@@ -52,6 +52,8 @@ export function useIntroSeen() {
         if (params.get('intro') === '1' || params.get('intro') === 'true') {
           return false
         }
+        // This page plays its own opening; don't run two in a row
+        if (window.location.pathname === '/sammelan') return true
       }
       return sessionStorage.getItem('tc-intro-seen') === '1'
     } catch {

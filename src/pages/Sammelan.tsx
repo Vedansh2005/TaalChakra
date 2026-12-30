@@ -1,5 +1,7 @@
 import { Calendar, Download, MapPin, Clock } from 'lucide-react'
 import { Reveal, SectionHeading, SafeImage, Button, PosterSlider } from '@/components/ui'
+import NaadparvaIntro from '@/components/intro/NaadparvaIntro'
+import naadparvaLogo from '@/assets/naadparva/logo.png'
 import { sammelan } from '@/content/sammelan'
 import { artists } from '@/content/artists'
 import { getCalendarUrl } from '@/utils/seo'
@@ -7,6 +9,7 @@ import { getCalendarUrl } from '@/utils/seo'
 export default function Sammelan() {
   return (
     <div className="bg-cream">
+      <NaadparvaIntro />
       {/* Page Header */}
       <section className="bg-navy-dark text-cream pt-28 sm:pt-32 pb-16 sm:pb-20 md:pt-40 md:pb-28 relative overflow-hidden">
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
@@ -20,8 +23,8 @@ export default function Sammelan() {
           <span className="inline-block px-3 py-1 bg-peach/15 text-peach border border-peach/30 rounded-sm text-xs font-semibold uppercase tracking-widest mb-4">
             Grand Musical Gathering
           </span>
-          <h1 className="text-display font-heading font-medium tracking-tight mb-6">
-            {sammelan.title}
+          <h1 className="mb-8">
+            <img src={naadparvaLogo} alt={sammelan.title} width={830} height={280} className="w-full max-w-[560px] h-auto mx-auto" />
           </h1>
 
           <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-6 text-sm sm:text-base text-cream/90 font-body mb-8">
@@ -113,12 +116,12 @@ export default function Sammelan() {
         </div>
       </section>
 
-      {/* 21 Artists Grid */}
+      {/* Artists Grid */}
       <section className="py-20 bg-blue-grey/40 border-y border-navy/5">
         <div className="container-narrow">
           <SectionHeading
             title="Performing Artists"
-            subtitle="Featuring 21 senior maestros, invited artists, and rising student performers."
+            subtitle="Featuring 23 senior maestros, invited artists, and rising student performers."
           />
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4 mt-12">
@@ -152,7 +155,7 @@ export default function Sammelan() {
         <div className="container-narrow">
           <SectionHeading
             title="The Venue"
-            subtitle="Kala Academy, Panaji — Goa's premier cultural center."
+            subtitle="Black Box, Kala Academy, Panaji — Goa's premier cultural center."
           />
           <div className="mt-8 rounded-sm overflow-hidden border border-navy/15 shadow-sm aspect-[16/9] max-h-[420px]">
             <iframe

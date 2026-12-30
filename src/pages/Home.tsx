@@ -604,7 +604,7 @@ export default function Home() {
               {sammelan.title}
             </h2>
             <p className="font-heading text-peach text-2xl mt-2 font-medium">
-              3 January 2027 · Kala Academy, Goa
+              3 January 2027 · Black Box, Kala Academy, Goa
             </p>
           </Reveal>
           <Reveal delay={0.2}>
