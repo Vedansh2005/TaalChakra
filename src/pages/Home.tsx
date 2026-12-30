@@ -1,13 +1,13 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { Calendar, MapPin, Music, Sparkles, ArrowRight } from 'lucide-react'
+import { Calendar, Music, Sparkles, ArrowRight } from 'lucide-react'
 import { Reveal, Button, SectionHeading, SafeImage } from '@/components/ui'
 import { useInView, useCounter } from '@/hooks'
 import { site } from '@/content/site'
 import { guruji } from '@/content/guruji'
 import { sammelan } from '@/content/sammelan'
-import { baithakDetails, sammelansOrganized } from '@/content/programs'
+import { baithakDetails } from '@/content/programs'
 import { getCalendarUrl } from '@/utils/seo'
 
 // ── Gallery images for the photo strip ───────────────────────
@@ -289,10 +289,31 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────
-          3. GURUJI PROFILE (20+ YEARS EXPERIENCE IN MENTORING)
+          3. OUR INSPIRATION & GURUJI PROFILE
       ───────────────────────────────────────────────────────── */}
-      <section className="bg-cream section-padding border-t border-navy/5" aria-label="About Guruji">
+      <section className="bg-cream section-padding border-t border-navy/5" aria-label="Our Inspiration and Guruji">
         <div className="container-narrow">
+          <SectionHeading
+            title="Our Inspiration"
+            subtitle="The gurus whose teaching guides our Guruji and Taal Chakra."
+          />
+          <div className="grid md:grid-cols-2 gap-6 md:gap-8 mb-16 md:mb-20">
+            {guruji.inspiration.map((g, i) => (
+              <Reveal key={g.name} delay={i * 0.1} className="h-full">
+                <div className="h-full flex flex-col sm:flex-row gap-5 p-4 bg-white border border-navy/10 rounded-sm shadow-sm">
+                  <div className="w-full sm:w-44 flex-shrink-0 aspect-square overflow-hidden rounded-xs bg-navy/5">
+                    <SafeImage src={g.photo} alt={g.name} className={`w-full h-full object-cover ${g.photoPosition}`} />
+                  </div>
+                  <div>
+                    <h3 className="font-heading text-xl font-bold text-navy leading-snug">{g.name}</h3>
+                    <p className="text-xs text-gold uppercase tracking-widest font-semibold mt-1 font-body">{g.role}</p>
+                    <p className="mt-3 text-base font-body text-ink/80 leading-relaxed">{g.short}</p>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
           <div className="grid md:grid-cols-12 gap-10 md:gap-16 items-center">
             {/* Guruji Photo */}
             <div className="md:col-span-5">
@@ -480,89 +501,7 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────
-          5. SAMMELANS & PROGRAMS ORGANIZED
-      ───────────────────────────────────────────────────────── */}
-      <section
-        id="sammelans"
-        className="section-padding bg-cream relative scroll-mt-16 border-t border-navy/5"
-        aria-label="Sammelans and Programs"
-      >
-        <div className="container-narrow">
-          <SectionHeading
-            title="Sammelans & Programs Organized"
-            subtitle="Landmark classical music festivals, annual Guru Vandana gatherings, and masterclasses."
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
-            {sammelansOrganized.map((item, idx) => (
-              <Reveal key={item.id} delay={idx * 0.1}>
-                <div className="bg-white border border-navy/10 rounded-sm overflow-hidden shadow-sm hover:shadow-md hover:border-gold/50 transition-all flex flex-col h-full group">
-                  <div className="relative aspect-[16/9] overflow-hidden bg-navy/5">
-                    <SafeImage
-                      src={item.image}
-                      alt={item.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                    />
-                    <div className="absolute top-3 left-3 bg-navy text-peach px-2.5 py-1 text-xs font-semibold rounded-xs">
-                      {item.badge}
-                    </div>
-                    <div className="absolute bottom-3 right-3 bg-cream/95 text-navy font-body px-2.5 py-0.5 text-xs font-semibold rounded-xs shadow-xs">
-                      {item.yearOrFrequency}
-                    </div>
-                  </div>
-
-                  <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between">
-                    <div>
-                      <h3 className="font-heading font-semibold text-2xl text-navy group-hover:text-gold transition-colors">
-                        {item.title}
-                      </h3>
-                      <p className="text-xs text-ink/60 font-body flex items-center gap-1.5 mt-1.5 mb-3">
-                        <MapPin size={13} className="text-gold" /> {item.venue}
-                      </p>
-                      <p className="text-sm text-ink/80 font-body leading-relaxed">
-                        {item.description[0]}
-                      </p>
-
-                      <ul className="mt-4 space-y-1.5 border-t border-navy/5 pt-3">
-                        {item.highlights.map((h, hIdx) => (
-                          <li
-                            key={hIdx}
-                            className="text-xs text-ink/70 font-body flex items-center gap-2"
-                          >
-                            <span className="text-gold font-bold">•</span>
-                            <span>{h}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div className="mt-6 pt-4 border-t border-navy/10 flex items-center justify-between">
-                      {item.id === 'sammelan-2027' ? (
-                        <Button to="/sammelan" variant="secondary" size="sm">
-                          Explore →
-                        </Button>
-                      ) : (
-                        <Link
-                          to="/programs"
-                          className="text-xs font-body font-semibold text-navy hover:text-gold transition-colors underline underline-offset-4 decoration-gold/60"
-                        >
-                          View Program Details →
-                        </Link>
-                      )}
-                      <span className="text-[11px] uppercase tracking-wider text-ink/50 font-medium">
-                        {item.badge}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ─────────────────────────────────────────────────────────
-          6. STATS STRIP
+          5. STATS STRIP
       ───────────────────────────────────────────────────────── */}
       <section
         className="bg-navy py-16 md:py-20 border-t-4 border-peach/30"
@@ -587,7 +526,7 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────
-          7. NAADPARVA 2027 BANNER
+          6. NAADPARVA 2027 BANNER
       ───────────────────────────────────────────────────────── */}
       <section
         className="relative bg-navy-dark section-padding overflow-hidden"
@@ -632,7 +571,7 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────
-          8. PHOTO STRIP
+          7. PHOTO STRIP
       ───────────────────────────────────────────────────────── */}
       <section className="bg-cream py-12 md:py-16" aria-label="Photo gallery">
         <Reveal>
@@ -658,7 +597,7 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────
-          9. CONTACT CTA
+          8. CONTACT CTA
       ───────────────────────────────────────────────────────── */}
       <section className="bg-navy-dark section-padding" aria-label="Contact us">
         <div className="container-narrow max-w-2xl mx-auto text-center">

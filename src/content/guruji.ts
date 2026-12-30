@@ -27,6 +27,38 @@ export const guruji = {
   summary:
     'Tabla player and music teacher with the Directorate of Art & Culture, Goa, currently teaching at St. Francis Xavier High School. He started his musical journey at the age of 6, trained for years under the late Pt. Maruti Kurdikar at Kala Academy Goa, and has been a disciple of Pt. Ramdas Palsule (Pune) since 2013. A Sangeet Visharad and an All India Radio B-High grade artist, he has accompanied eminent artists at major sammelans and imparts tabla education to 40+ students as selfless seva.',
 
+  // ── Our Inspiration: "short" shows on Home, "bio" on the Guruji page ──
+  inspiration: [
+    {
+      name: 'Pandit Ramdas Palsule',
+      role: 'Tabla Maestro, Pune',
+      photo: '/images/guruji/ramdas-palsule.webp',
+      photoPosition: 'object-top',
+      short:
+        'A renowned tabla maestro from Pune and a disciple of Taalyogi Pt. Suresh Talwalkar. Our Guruji has been learning from him since 2013, and that learning reaches every student of Taal Chakra.',
+      bio: [
+        'Pandit Ramdas Palsule is a renowned tabla maestro from Pune and a disciple of Taalyogi Pt. Suresh Talwalkar. An A grade artist of All India Radio and Doordarshan, he trained as a mechanical engineer before choosing a life in music.',
+        'He is known for his solo playing and has accompanied many of the great names of Indian classical music, including Pt. Jasraj, Pt. Shivkumar Sharma, Pt. Hariprasad Chaurasia and Pt. Birju Maharaj. He is also a dedicated teacher: a Guru at the Lalit Kala Kendra, University of Pune, and a founding member of Avartan Gurukul.',
+      ],
+      inspires:
+        'Shri Tukaram Bitye Govekar has been his disciple since 2013. Even as a teacher, our Guruji remains a student, and that is the example Taal Chakra follows.',
+    },
+    {
+      name: 'Late Pandit Maruti Venkatesh Kurdikar',
+      role: 'Tabla Guru, Goa',
+      photo: '/images/guruji/maruti-kurdikar.webp',
+      photoPosition: 'object-bottom',
+      short:
+        'The guru who gave our Guruji years of systematic tabla training at Kala Academy Goa. The foundation he laid lives on in the way tabla is taught at Taal Chakra.',
+      bio: [
+        'Late Pandit Maruti Venkatesh Kurdikar taught our Guruji at Kala Academy Goa and at the Swami Vivekananda Society, Panaji.',
+        'Under him, Shri Tukaram Bitye Govekar received systematic training in tabla, along with lessons in pakhawaj, until 2009.',
+      ],
+      inspires:
+        'The foundation he laid lives on in our Guruji’s playing and teaching, and is passed on to the students of Taal Chakra today.',
+    },
+  ],
+
   gurus: [
     { name: 'Late Shri Manohar Kalangutkar', detail: 'First tabla lessons from the age of 6' },
     { name: 'Shri Ratnakar Shetgaonkar', detail: '3 years at Bal Bhavan, Siolim' },

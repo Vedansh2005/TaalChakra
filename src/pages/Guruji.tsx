@@ -1,4 +1,4 @@
-import { Reveal, SafeImage } from '@/components/ui'
+import { Reveal, SafeImage, SectionHeading } from '@/components/ui'
 import { guruji } from '@/content/guruji'
 
 export default function Guruji() {
@@ -27,8 +27,41 @@ export default function Guruji() {
         </div>
       </section>
 
+      {/* Our Inspiration */}
+      <section className="section-padding" aria-label="Our Inspiration">
+        <div className="container-narrow">
+          <SectionHeading
+            title="Our Inspiration"
+            subtitle="The gurus whose teaching guides our Guruji and Taal Chakra."
+          />
+          <div className="space-y-14 md:space-y-20">
+            {guruji.inspiration.map((g, i) => (
+              <Reveal key={g.name}>
+                <article className="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
+                  <div className={`md:col-span-5 p-3 bg-blue-grey border border-navy/10 shadow-md ${i % 2 ? 'md:order-last' : ''}`}>
+                    <div className="aspect-square overflow-hidden bg-navy-dark/10">
+                      <SafeImage src={g.photo} alt={g.name} className={`w-full h-full object-cover ${g.photoPosition}`} />
+                    </div>
+                  </div>
+                  <div className="md:col-span-7">
+                    <span className="text-xs uppercase tracking-widest text-gold font-semibold">{g.role}</span>
+                    <h3 className="text-2xl md:text-3xl font-heading font-semibold text-navy mt-1 leading-tight">{g.name}</h3>
+                    <div className="mt-5 space-y-4 text-ink/85 text-lg leading-relaxed font-body">
+                      {g.bio.map((p) => (
+                        <p key={p}>{p}</p>
+                      ))}
+                      <p className="text-navy font-medium italic border-l-2 border-gold pl-4">{g.inspires}</p>
+                    </div>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Portrait & Biography */}
-      <section className="section-padding">
+      <section className="section-padding border-t border-navy/10">
         <div className="container-narrow">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Guruji Portrait */}
