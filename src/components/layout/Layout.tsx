@@ -2,6 +2,18 @@ import { Outlet, useLocation } from 'react-router-dom'
 import { useEffect, Suspense } from 'react'
 import Header from './Header'
 import Footer from './Footer'
+import { site } from '@/content/site'
+
+const pageTitles: Record<string, string> = {
+  '/': 'Indian Classical Music, Siolim, Goa',
+  '/about': 'About',
+  '/guruji': 'Our Guruji',
+  '/programs': 'Programs & Activities',
+  '/students': 'Our Students',
+  '/gallery': 'Gallery',
+  '/sammelan': 'NAADPARVA 2027',
+  '/contact': 'Contact',
+}
 
 function PageLoader() {
   return (
@@ -16,7 +28,12 @@ function PageLoader() {
 }
 
 export default function Layout() {
-  const { hash, key } = useLocation()
+  const { pathname, hash, key } = useLocation()
+
+  useEffect(() => {
+    const page = pageTitles[pathname.replace(/(.)\/$/, '$1')] ?? 'Page Not Found'
+    document.title = pathname === '/' ? `${site.name} — ${page}` : `${page} | ${site.name}`
+  }, [pathname])
 
   // Scroll to top or to the hash target on every navigation; keyed on `key` so re-clicking the current link scrolls too
   useEffect(() => {

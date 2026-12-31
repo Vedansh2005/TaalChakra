@@ -191,7 +191,7 @@ export default function Header() {
         createPortal(
           <div
             id="mobile-nav-overlay"
-            className="fixed inset-0 z-[9999] bg-[#0c1a2b] flex flex-col lg:hidden select-none"
+            className="fixed inset-0 z-[9999] bg-[#0c1a2b] flex flex-col xl:hidden select-none"
             style={{ overscrollBehavior: 'contain' }}
             role="dialog"
             aria-modal="true"

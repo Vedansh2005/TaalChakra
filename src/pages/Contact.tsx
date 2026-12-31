@@ -27,6 +27,11 @@ export default function Contact() {
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
+    if (!formData.name.trim() || !formData.message.trim()) {
+      setStatus('error')
+      setErrorMessage('Please fill in your name and message.')
+      return
+    }
     setStatus('loading')
     setErrorMessage('')
 
@@ -75,7 +80,7 @@ export default function Contact() {
             Get in Touch
           </h1>
           <p className="mt-4 text-cream/70 text-lg max-w-2xl font-body">
-            Whether inquiring about admissions, baithaks, workshops, or supporting NAADPARVA 2027, we would love to hear from you.
+            Whether inquiring about admissions, baithaks, workshops, or NAADPARVA 2027, we would love to hear from you.
           </p>
         </div>
       </section>
@@ -104,9 +109,18 @@ export default function Contact() {
                       ? 'Thank you for reaching out. We will connect with you soon.'
                       : 'Your message is ready in your email app. Please press Send there to deliver it.'}
                   </p>
+                  {!endpoint && (
+                    <p className="text-sm text-green-800 font-body">
+                      Nothing opened?{' '}
+                      <a href={social.whatsapp} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+                        Message us on WhatsApp
+                      </a>{' '}
+                      or write to {site.contact.email}.
+                    </p>
+                  )}
                   <Button
                     onClick={() => setStatus('idle')}
-                    variant="outline"
+                    variant="secondary"
                     size="sm"
                     className="mt-4"
                   >
@@ -151,10 +165,12 @@ export default function Contact() {
                       <input
                         type="tel"
                         id="phone"
+                        pattern="[0-9+\- ]{10,16}"
+                        title="Please enter a valid phone number, digits only"
                         required
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        placeholder="e.g. 9130754175"
+                        placeholder="e.g. 98XXXXXXXX"
                         className="w-full px-4 py-3 bg-cream/40 border border-navy/15 rounded-sm text-ink focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold font-body"
                       />
                     </div>
@@ -260,7 +276,7 @@ export default function Contact() {
                     href={`https://wa.me/${site.contact.whatsapp}?text=Hello%20Taal%20Chakra%20Sangeet%20Saunstha`}
                     variant="primary"
                     size="md"
-                    className="w-full bg-emerald-700 hover:bg-emerald-800 text-white flex items-center justify-center gap-2"
+                    className="w-full !bg-emerald-700 hover:!bg-emerald-800 !text-white flex items-center justify-center gap-2"
                   >
                     <MessageCircle size={18} /> Chat on WhatsApp
                   </Button>

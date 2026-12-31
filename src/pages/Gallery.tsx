@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, ChevronLeft, ChevronRight } from 'lucide-react'
-import { Reveal, SectionHeading, SafeImage } from '@/components/ui'
+import { Reveal, SafeImage } from '@/components/ui'
 import { useGalleryImages } from '@/hooks'
 import { galleryCategories } from '@/content/gallery'
 import type { GalleryCategory } from '@/content/gallery'
@@ -14,6 +14,11 @@ function Gallery() {
   const filteredImages = activeCategory === 'all'
     ? images
     : images.filter((img) => img.category === activeCategory)
+
+  // A filter appears once it has at least one photo
+  const visibleCategories = galleryCategories.filter(
+    (cat) => cat.id === 'all' || images.some((img) => img.category === cat.id),
+  )
 
   const isLightboxOpen = lightboxIndex !== null
 
@@ -74,11 +79,10 @@ function Gallery() {
   /* ───────── Helpers ───────── */
 
   function formatAltText(filename: string): string {
-    // Strip extension and category prefix, replace hyphens/underscores with spaces
-    const withoutExt = filename.replace(/\.[^/.]+$/, '')
-    const withoutPrefix = withoutExt.replace(/^[^-_]+-/, '')
-    return withoutPrefix
-      .replace(/[-_]/g, ' ')
+    // guru-vandana-01.jpg → "Guru Vandana 1"
+    return filename
+      .replace(/\.[^/.]+$/, '')
+      .replace(/[-_]0*/g, ' ')
       .replace(/\b\w/g, (c) => c.toUpperCase())
   }
 
@@ -88,11 +92,11 @@ function Gallery() {
       <section className="bg-navy-dark py-24 md:py-32 pt-28 sm:pt-32">
         <div className="container-narrow text-center">
           <Reveal>
-            <SectionHeading
-              title="Gallery"
-              subtitle="Glimpses of baithaks, intensive workshops, and annual celebrations."
-              dark
-            />
+            <div className="heading-line mb-4 mx-auto" />
+            <h1 className="text-display font-heading font-medium tracking-tight text-cream">Gallery</h1>
+            <p className="mt-3 text-lg max-w-2xl mx-auto text-cream/70">
+              Glimpses of baithaks, performances, and annual celebrations.
+            </p>
           </Reveal>
         </div>
       </section>
@@ -103,7 +107,7 @@ function Gallery() {
           {/* Filter bar */}
           <div className="mb-10 -mx-4 px-4 overflow-x-auto scrollbar-hide">
             <div className="flex items-center gap-2 sm:gap-3 sm:justify-center min-w-max">
-              {galleryCategories.map((cat) => {
+              {visibleCategories.map((cat) => {
                 const isActive = activeCategory === cat.id
                 return (
                   <button
@@ -174,7 +178,7 @@ function Gallery() {
 
           {/* Empty state */}
           {filteredImages.length === 0 && (
-            <p className="text-center font-body text-blue-grey py-16 text-lg">
+            <p className="text-center font-body text-ink/60 py-16 text-lg">
               No images found in this category.
             </p>
           )}
@@ -202,6 +206,7 @@ function Gallery() {
             {/* Close button */}
             <button
               onClick={closeLightbox}
+              autoFocus
               className="
                 absolute top-4 right-4 z-10 p-2 rounded-full
                 text-cream/80 hover:text-cream bg-navy-dark/40

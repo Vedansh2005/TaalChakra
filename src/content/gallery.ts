@@ -1,4 +1,4 @@
-// Gallery settings — the gallery auto-loads images from public/images/gallery.
+// Gallery settings — the gallery auto-loads images from src/assets/gallery.
 // Just drop files into that folder. Name them with a category prefix:
 //   workshop-01.jpg, baithak-01.jpg, guru-vandana-01.jpg, performance-01.jpg, event-01.jpg
 // The category is derived from the filename prefix.

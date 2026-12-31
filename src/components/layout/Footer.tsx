@@ -61,7 +61,7 @@ export default function Footer() {
             <p className="text-sm leading-relaxed max-w-md text-cream/60">
               {site.footerLine}
             </p>
-            <p className="mt-3 text-xs text-cream/40">{site.registrationLine}</p>
+            <p className="mt-3 text-xs text-cream/60">{site.registrationLine}</p>
           </div>
 
           {/* Col 2: Quick links */}
@@ -136,7 +136,7 @@ export default function Footer() {
 
         {/* Bottom bar: Committee info & copyright */}
         <div className="mt-10 sm:mt-14 pt-6 border-t border-cream/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="text-xs text-cream/40 text-center sm:text-left space-y-1">
+          <div className="text-xs text-cream/60 text-center sm:text-left space-y-1">
             <p className="break-words leading-relaxed">
               Committee:{' '}
               {site.committee
@@ -151,7 +151,7 @@ export default function Footer() {
           </div>
           <button
             onClick={scrollToTop}
-            className="flex items-center gap-2 text-xs text-cream/40 hover:text-peach transition-colors cursor-pointer"
+            className="flex items-center gap-2 text-xs text-cream/60 hover:text-peach transition-colors cursor-pointer"
             aria-label="Back to top"
           >
             Back to top <ArrowUp size={14} />
@@ -159,7 +159,7 @@ export default function Footer() {
         </div>
 
         {/* Developer Watermark / Credits */}
-        <div className="mt-6 pt-5 border-t border-cream/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/45">
+        <div className="mt-6 pt-5 border-t border-cream/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/60">
           <p className="flex items-center gap-1.5 flex-wrap justify-center sm:justify-start">
             <span>Designed &amp; Developed by</span>
             <a

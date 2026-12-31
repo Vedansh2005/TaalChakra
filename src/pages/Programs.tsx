@@ -225,7 +225,7 @@ export default function Programs() {
                           Explore →
                         </Button>
                       ) : (
-                        <Button to="/contact" variant="outline" size="sm">
+                        <Button to="/contact" variant="secondary" size="sm">
                           Inquire to Attend
                         </Button>
                       )}

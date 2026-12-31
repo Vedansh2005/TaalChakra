@@ -1,5 +1,5 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
-import { useRef } from 'react'
+import { Fragment, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { Calendar, Music, Sparkles, ArrowRight } from 'lucide-react'
 import { Reveal, Button, SectionHeading, SafeImage } from '@/components/ui'
@@ -153,13 +153,12 @@ export default function Home() {
             animate="visible"
           >
             {heroWords.map((word, i) => (
-              <motion.span
-                key={i}
-                variants={wordChild}
-                className="inline-block mr-[0.28em]"
-              >
-                {word}
-              </motion.span>
+              // the real space keeps the words apart for search engines and screen readers
+              <Fragment key={i}>
+                <motion.span variants={wordChild} className="inline-block">
+                  {word}
+                </motion.span>{' '}
+              </Fragment>
             ))}
           </motion.h1>
 

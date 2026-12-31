@@ -42,7 +42,7 @@ export const students: Student[] = [
     name: 'Bhise Gawas',
     photo: '/images/students/bhise-gawas.jpg',
     achievements: ['Merit performer in music events in Goa and outside'],
-    bio: 'Dedicated disciple undergoing rigorous training under Pt. Dayanand Govekar.',
+    bio: 'Dedicated disciple undergoing rigorous training under Shri Tukaram Bitye Govekar.',
   },
   {
     id: 'ninad-ajarekar',
