@@ -608,7 +608,7 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-4 text-base sm:text-lg font-body text-cream/70 leading-relaxed">
-              Whether you want to learn, attend our monthly baithaks, collaborate, sponsor NAADPARVA 2027, or simply connect — we would love to hear from you.
+              Whether you want to learn, attend our monthly baithaks, collaborate, or simply connect — we would love to hear from you.
             </p>
           </Reveal>
           <Reveal delay={0.2}>

@@ -42,7 +42,7 @@ All text on the website is kept in simple, clearly labeled files inside the **`s
 | **`src/content/programs.ts`** | Details of musical workshops, monthly baithaks, annual Guru Vandana, and stage performances. |
 | **`src/content/students.ts`** | List of students, their bios, achievements, and competition prizes. |
 | **`src/content/artists.ts`** | The performing artists for the Sangeet Sammelan 2027 and their short bios. |
-| **`src/content/sammelan.ts`** | Sammelan event date, time, venue, Google Maps link, objectives, sponsorship tiers, and the flag to show/hide sponsorship amounts (`showSponsorshipAmounts: true/false`). |
+| **`src/content/sammelan.ts`** | Sammelan event date, time, venue, Google Maps link, objectives, and posters. |
 | **`src/content/gallery.ts`** | Gallery category filters (Workshops, Baithaks, Guru Vandana, Performances, Events). |
 | **`src/content/social.ts`** | Links to Instagram, YouTube, Facebook, and WhatsApp. |
 
@@ -126,7 +126,6 @@ If left blank, the form automatically uses the visitor's email client to email `
 ```text
 taalchakra-website/
 ├── public/                 # Static assets (images, fonts, docs, robots, sitemap)
-│   ├── docs/proposal.pdf   # Sponsorship Proposal PDF download
 │   ├── images/             # All website photography & logo
 │   ├── robots.txt
 │   └── sitemap.xml

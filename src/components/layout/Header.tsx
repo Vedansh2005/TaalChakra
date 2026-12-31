@@ -4,7 +4,6 @@ import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { Menu, X, Phone, MessageCircle, Instagram } from 'lucide-react'
 import { site } from '@/content/site'
 import { social } from '@/content/social'
-import Button from '@/components/ui/Button'
 
 interface NavLinkItem {
   label: string
@@ -147,14 +146,6 @@ export default function Header() {
                 </Link>
               )
             })}
-            <Button
-              to="/sammelan#sponsors"
-              variant="outline"
-              size="sm"
-              className="ml-2.5 py-1.5 px-3.5 text-xs border-peach/70 hover:border-peach whitespace-nowrap"
-            >
-              Support Us
-            </Button>
           </nav>
 
           {/* Medium Screen Sub-nav (lg) */}
@@ -267,17 +258,6 @@ export default function Header() {
                   )
                 })}
               </nav>
-
-              {/* Support Us Button */}
-              <div className="pt-2">
-                <button
-                  type="button"
-                  onClick={() => handleMobileNav('/sammelan#sponsors')}
-                  className="w-full py-3 px-4 rounded-sm bg-peach text-navy hover:bg-peach/90 active:bg-peach/80 text-sm font-semibold tracking-wide uppercase transition-colors shadow-md text-center cursor-pointer select-none touch-manipulation block"
-                >
-                  Support Taal Chakra
-                </button>
-              </div>
 
               {/* Quick Contact & WhatsApp Actions */}
               <div className="pt-4 border-t border-cream/10 space-y-2.5">

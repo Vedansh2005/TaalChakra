@@ -15,7 +15,7 @@ const strokes = [1.9, 2.2, 2.5]
 
 export default function NaadparvaIntro() {
   const reducedMotion = useReducedMotion()
-  // Links straight to a section (e.g. /sammelan#sponsors) skip the opening
+  // Links straight to a section (a #hash) skip the opening
   const [open, setOpen] = useState(() => !reducedMotion && !window.location.hash)
   const [ready, setReady] = useState(false)
 
